@@ -1,0 +1,38 @@
+{
+  "homeCamera": {
+    "north": 38,
+    "east": 24,
+    "south": 36,
+    "west": 21
+  },
+  "catalog": [
+    {
+      "id": "3chNzj13TB",
+      "type": "wms-group",
+      "name": "Drought Monitoring Data Catalogue",
+      "url": "https://emt-datacube-ows.ngrok.app/wms"
+    }
+  ],
+  "viewerMode": "2D",
+  "baseMaps": {
+    "defaultBaseMapId": "basemap-esri-world",
+    "enabledBaseMaps": [
+      "basemap-esri-world",
+      "maptiler-satellite",
+      "basemap-openstreetmap"
+    ],
+    "items": [
+      {
+        "item": {
+          "id": "basemap-esri-world",
+          "type": "esri-mapServer",
+          "name": "Esri World Imagery",
+          "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+          "layers": "World Imagery",
+          "opacity": 1.0
+        },
+        "image": "basemap-images/satellite.png"
+      }
+    ]
+  }
+}

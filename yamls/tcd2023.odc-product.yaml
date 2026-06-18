@@ -1,0 +1,29 @@
+---
+name: tcd2023
+license: CC-BY-4.0
+metadata_type: eo3
+description: Tree Density Cover 2023
+
+metadata:
+  product:
+    name: tcd2023
+  properties:
+    odc:file_format: GeoTIFF
+    odc:product_family: ard
+    dea:product_maturity: stable
+
+load:
+  crs: EPSG:3035
+  resolution:
+    x: 10
+    y: -10
+  align:
+    x: 0
+    y: 0
+
+measurements:
+  - name: "tcd"
+    aliases: [tcd]
+    units: "1"
+    dtype: uint8
+    nodata: 255
