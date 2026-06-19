@@ -58,7 +58,7 @@ if __name__ == "__main__":
     start_time = time.time()
     dc = datacube.Datacube(app='tcdingest', env='droughtchelmos')
     
-    SRC_DIR = Path("../drought/anciliary/TCD_2023_10m/wekeo_zips")
+    SRC_DIR = Path("../../drought/anciliary/TCD_2023_10m/wekeo_zips")
     NASROOT = "//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS"
     PRODUCT_NAME = "tcd2023"
 
@@ -69,7 +69,7 @@ if __name__ == "__main__":
     #       PROCESS
     # -------------------
     zip_files = sorted(SRC_DIR.glob("*.zip"))
-    
+    print(zip_files)
     for zip_path in zip_files:
         try:
             DATASET = zip_path.stem
