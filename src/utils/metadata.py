@@ -158,7 +158,7 @@ def reorder_measurements(product: str, relative_name_measurements: list[str]) ->
         baseline_NDVI_mean.tif
     """
 
-    dc = datacube.Datacube(app='reorder', env='drought')
+    dc = datacube.Datacube(app='reorder', env='droughtchelmos')
     bands = list(dc.list_measurements().loc[product].name.values)
 
     def extract_band(fname: str) -> str:

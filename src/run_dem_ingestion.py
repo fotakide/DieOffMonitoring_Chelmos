@@ -37,7 +37,7 @@ if __name__ == "__main__":
                         )
     
     # 1) load AOI
-    tile_geojson_filepath='../anciliary/grid_20_v2.geojson'
+    tile_geojson_filepath='../anciliary/grid_20_v2_Chelmos.geojson'
     tiles = gpd.read_file(tile_geojson_filepath)
     requested_len = len(tiles)
         

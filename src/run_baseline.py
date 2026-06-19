@@ -36,7 +36,7 @@ if __name__ == "__main__":
                         )
     
     # 1) generate/refresh the .geojson tasks
-    tile_geojson_filepath='../anciliary/grid_20_v2.geojson'
+    tile_geojson_filepath='../anciliary/grid_20_v2_Chelmos.geojson'
     
     # 2) collect tasks
     tiles = gpd.read_file(tile_geojson_filepath)

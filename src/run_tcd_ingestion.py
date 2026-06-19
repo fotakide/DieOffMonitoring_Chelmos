@@ -56,7 +56,7 @@ if __name__ == "__main__":
     #       CONFIG
     # -------------------
     start_time = time.time()
-    dc = datacube.Datacube(app='tcdingest', env='drought')
+    dc = datacube.Datacube(app='tcdingest', env='droughtchelmos')
     
     SRC_DIR = Path("../drought/anciliary/TCD_2023_10m/wekeo_zips")
     NASROOT = "//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS"

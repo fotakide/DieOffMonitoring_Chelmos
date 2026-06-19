@@ -50,7 +50,7 @@ def z_normalization(year_month: str, tile_id: str):
     end_date = dt.replace(day=last_day).strftime("%Y-%m-%d")
     datetime_list = [int(start_date[:4]), int(start_date[5:7]), int(start_date[8:10])] 
     
-    dc = datacube.Datacube(app='znorm', env='drought')
+    dc = datacube.Datacube(app='znorm', env='droughtchelmos')
     
     start_time = time.time()
     logging.info(f'Starting Z-Normalization for {tile_id} | {year_month}')

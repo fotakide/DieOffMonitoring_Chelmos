@@ -58,7 +58,7 @@ def baseline_metrics(baseline_start: str, baseline_end: str, tile_id: str):
     client = Client(cluster)
     logging.info(f'Dask dashboard is available at: {client.dashboard_link}')
     
-    dc = datacube.Datacube(app='basecomp', env='drought')
+    dc = datacube.Datacube(app='basecomp', env='droughtchelmos')
     
     try:
         start_time = time.time()            

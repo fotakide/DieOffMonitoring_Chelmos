@@ -108,7 +108,7 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
         
         logging.info('                          ')
         logging.info('Establishing connection to datacube')
-        dc = datacube.Datacube(app='Composite generation', env='drought')
+        dc = datacube.Datacube(app='Composite generation', env='droughtchelmos')
         
         logging.info('                          ')
         logging.info('Sanity test: Check if dataset already exists in the datacube')

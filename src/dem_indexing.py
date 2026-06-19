@@ -87,7 +87,7 @@ def dem_writing_indexing(dem: xr.Dataset, tile: gpd.GeoDataFrame):
         log.info(f'Dataset location: {dataset_path}')
             
         log.info('Connecting to Data Cube')
-        dc = datacube.Datacube(app='demingestion', env='drought')
+        dc = datacube.Datacube(app='demingestion', env='droughtchelmos')
         log.info(dc.index.url)   
         
         log.info('Sanity check that product exist')
