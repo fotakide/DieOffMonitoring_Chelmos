@@ -204,7 +204,7 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
         
         tile_geobox = odc.geo.geobox.GeoBox.from_bbox(
             tile_bbox, 
-            resolution=odc.geo.Resolution(x=20,y=-20)
+            resolution=odc.geo.Resolution(x=10,y=-10)
         )
 
         

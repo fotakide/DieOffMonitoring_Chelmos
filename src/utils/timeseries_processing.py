@@ -120,7 +120,7 @@ def process_epsg(filtered_items, aoi_bbox, EPSG):
     logging.info(f'    Filtering items with native UTM EPSG:{EPSG}')
     epsg_filtered_items = [item for item in filtered_items if item.properties['proj:epsg']==EPSG]
     logging.info(f'    {len(epsg_filtered_items)} Items in EPSG:{EPSG}')
-    for RESOLUTION in [20, 10]:
+    for RESOLUTION in [10, 20]:
         if RESOLUTION==10:
             BANDS=BANDS_R10m
         else:
@@ -145,14 +145,14 @@ def process_epsg(filtered_items, aoi_bbox, EPSG):
         
         logging.info(f'        Cube has been downloaded')
         
-        if RESOLUTION==10:
-            logging.info('        Reproject to downsample 10m bands to 20m by Resampling.average 2x2 binning and shape matching with odc.geo.GeoBox')
+        if RESOLUTION==20:
+            logging.info('        Reproject to pseudo-upsample 20m bands to 10m by Resampling.bilinear and shape matching with odc.geo.GeoBox')
             # ds_cube = s2_downsample_dataset_10m_to_20m(ds_cube)
             # RESAMPLING_ALGO = "average" # not the same as rasterio.enums.Resampling.average
             # logging.info(f'        Align binned bands to native 20m bands (shape matching): method={RESAMPLING_ALGO}')
             # ds_bands = ds_cube.odc.reproject(how=geobox, resampling=RESAMPLING_ALGO)
-            ds_bands = ds_cube.odc.reproject(how=geobox, resampling=Resampling.average) #, dst_nodata=0)
-        elif RESOLUTION==20:
+            ds_bands = ds_cube.odc.reproject(how=geobox, resampling=Resampling.bilinear) #, dst_nodata=0)
+        elif RESOLUTION==10:
             logging.info('        Fix order of dimensions')
             ds_bands = ds_cube[['time','y','x']+list(ds_cube.data_vars)]
             geobox = ds_cube.odc.geobox
@@ -164,9 +164,9 @@ def process_epsg(filtered_items, aoi_bbox, EPSG):
     
     logging.info('                       ')
     logging.info('    Merging bands in a single dataset')
-    logging.info('    Ensure all partial datasets are at (x=20, y=-20) resolution')
+    logging.info('    Ensure all partial datasets are at (x=10, y=-10) resolution')
     for dataset in processed_bands:
-        dataset.odc.geobox.resolution == odc.geo.Resolution(x=20, y=-20)
+        dataset.odc.geobox.resolution == odc.geo.Resolution(x=10, y=-10)
     
     logging.info('    Clip to the intersection of indexes')
     xmin = xmax = ymin = ymax = None

@@ -91,7 +91,7 @@ def copdem_ingestion(tiles: gpd.GeoDataFrame):
         geobox_total = GeoBox.from_bbox(
             bbox.to_crs(crs='EPSG:3035'), 
             crs='EPSG:3035', 
-            resolution=20)
+            resolution=10)
         
         logging.info('Connecting to MPC')
         mpc_catalog = pystac_client.Client.open(
