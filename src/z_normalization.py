@@ -56,7 +56,7 @@ def z_normalization(year_month: str, tile_id: str):
     logging.info(f'Starting Z-Normalization for {tile_id} | {year_month}')
 
     logging.info('Create directories and naming conversions')   
-    NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT'
+    NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS'
     PRODUCT_NAME = 'z_normalized'
     FOLDER=f'{PRODUCT_NAME}/{tile_id.split('_')[0]}/{tile_id.split('_')[1]}/{datetime_list[0]}/{datetime_list[1]}/01'
     DATASET= f'S2L2A_znorm_{tile_id.replace('_','')}_{datetime_list[0]}{datetime_list[1]}'

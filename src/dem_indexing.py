@@ -72,7 +72,7 @@ def dem_writing_indexing(dem: xr.Dataset, tile: gpd.GeoDataFrame):
        
         log.info('Create directories and naming conversions')   
         
-        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT'
+        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS'
         PRODUCT_NAME = 'copdem'
         FOLDER=f'{PRODUCT_NAME}/{tile_id.split('_')[0]}/{tile_id.split('_')[1]}'
         DATASET= f'COPDEM30_{tile_id.replace('_','')}'

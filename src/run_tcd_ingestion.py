@@ -58,8 +58,8 @@ if __name__ == "__main__":
     start_time = time.time()
     dc = datacube.Datacube(app='tcdingest', env='drought')
     
-    SRC_DIR = Path("../anciliary/TCD_2023_10m/wekeo_zips")
-    NASROOT = "//nas-rs.topo.auth.gr/Latomeia/DROUGHT"
+    SRC_DIR = Path("../drought/anciliary/TCD_2023_10m/wekeo_zips")
+    NASROOT = "//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS"
     PRODUCT_NAME = "tcd2023"
 
     collection_path = f"{NASROOT}/{PRODUCT_NAME}"

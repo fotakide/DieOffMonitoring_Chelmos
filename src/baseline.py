@@ -63,7 +63,7 @@ def baseline_metrics(baseline_start: str, baseline_end: str, tile_id: str):
     try:
         start_time = time.time()            
         logging.info('Create directories and naming conversions')   
-        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT'
+        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS'
         PRODUCT_NAME = 'baseline'
         FOLDER=f'{PRODUCT_NAME}/{tile_id.split('_')[0]}/{tile_id.split('_')[1]}/{baseline_start.replace('-','')}_{baseline_end.replace('-','')}'
         DATASET= f'S2L2A_baseline_{tile_id.replace('_','')}_{baseline_start.replace('-','')}_{baseline_end.replace('-','')}'

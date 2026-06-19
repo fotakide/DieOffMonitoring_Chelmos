@@ -164,7 +164,7 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
         logging.info('Create directories and naming conversions')   
         yyyy = year_month[0:4]
         mm1 = year_month[5:8]     
-        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT'
+        NASROOT='//nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS'
         PRODUCT_NAME = 'composites'
         FOLDER=f'{PRODUCT_NAME}/{tile_id.split('_')[0]}/{tile_id.split('_')[1]}/{yyyy}/{mm1}/01'
         DATASET= f'S2L2A_medcomp_{tile_id.replace('_','')}_{yyyy}{mm1}'
