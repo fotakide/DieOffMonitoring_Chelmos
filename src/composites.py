@@ -259,7 +259,7 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
         else:
             REFINEMENT_FLAG = 'REFINED'
 
-        N = 10
+        N = 4 # per-MGRS-tile
         logging.info(f'Looking for up to {N} cleanest images within spatiotemporal range of each MGRS tile')
         filtered_items = []
         mgrs_tiles = np.unique([i.properties['s2:mgrs_tile'] for i in refined_items])
@@ -270,10 +270,8 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
                 i for i in refined_items if i.properties['s2:mgrs_tile'] == str(mgrstile)
                 ], key=lambda item: item.properties['eo:cloud_cover'])
             
-            if len(item_mgrs_sorted) > N:
-                filtered_items.extend(item_mgrs_sorted[:N])
-            else:
-                filtered_items.extend(item_mgrs_sorted)
+            filtered_items.extend(item_mgrs_sorted[:N])
+            
         logging.info(f"Filtered cleanest scenes: Kept {len(filtered_items)} out of {len(refined_items)} items. ")
         logging.info(f"        Included MGRS Tiles: {mgrs_tiles}")
         logging.info(f"        Included EPSG codes: {epsgs}")
