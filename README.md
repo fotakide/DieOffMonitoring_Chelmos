@@ -27,12 +27,12 @@ Based on [Open Data Cube](https://www.opendatacube.org/). For the EODC, the foll
 6. Verified dataset storage, indexing, and retrieval from NAS using EO3 datasets and EODC
 
 ### Tiling schema
-The study area is divided into 23 tiles, each measuring 48 × 48 km. [Tile naming](https://knowledge.dea.ga.gov.au/guides/reference/collection_3_summary_grid/) follows a `x00y00` format without negative indices. In 20-m imagery this translates to `time×variables×2400×2400` pixel time series. A 2400×2400 size was found appropriate for an effective processing in a 32GB - 8 CPU configuration, with an average product delivery time of 7 minutes.
+The study area is divided into 23 tiles, each measuring 48 × 48 km. [Tile naming](https://knowledge.dea.ga.gov.au/guides/reference/collection_3_summary_grid/) follows a `x00y00` format without negative indices. In 10-m imagery this translates to `time×variables×2400×2400` pixel time series. A 2400×2400 size was found appropriate for an effective processing in a 32GB - 8 CPU configuration, with an average product delivery time of 7 minutes.
 
 ![Grid](wiki_img/Grid.jpg)
 
 ## Composite generation
-The composite pipeline automates the creation of 20-m monthly median mosaics of Sentinel-2 L2A data using the [Planetary Computer](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a) through the [STAC catalog](https://planetarycomputer.microsoft.com/api/stac/v1).
+The composite pipeline automates the creation of 10-m monthly median mosaics of Sentinel-2 L2A data using the [Planetary Computer](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a) through the [STAC catalog](https://planetarycomputer.microsoft.com/api/stac/v1).
 
 ### Key points
 - **Input**: GeoJSON configuration files define the year–month and tile code to process. *Now configured in [`./src/run_composites.py#L36`](https://github.com/fotakide/DieOffMonitoring/blob/main/src/run_composites.py#L42).*
