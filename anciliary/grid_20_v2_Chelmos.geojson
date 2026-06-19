@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "grid_20_debug",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "tile_ids": "x09_y10" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 22.036426495899281, 38.316356329057371 ], [ 21.959886085480985, 37.886851931904602 ], [ 22.496633479946851, 37.817474572166404 ], [ 22.576446150749732, 38.246466767503151 ], [ 22.036426495899281, 38.316356329057371 ] ] ] } }
+]
+}
