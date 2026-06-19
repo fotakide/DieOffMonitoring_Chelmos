@@ -15,8 +15,8 @@ metadata:
 load:
   crs: EPSG:3035
   resolution:
-    x: 20
-    y: -20
+    x: 10
+    y: -10
   align:
     x: 0
     y: 0
