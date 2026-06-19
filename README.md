@@ -26,6 +26,14 @@ Based on [Open Data Cube](https://www.opendatacube.org/). For the EODC, the foll
 5. [Defined EO products](https://opendatacube.readthedocs.io/en/latest/installation/product-definitions.html)
 6. Verified dataset storage, indexing, and retrieval from NAS using EO3 datasets and EODC
 
+### Adding products
+```
+set DATACUBE_ENVIRONMENT=droughtchelmos
+datacube system init
+>cd yamls
+datacube product add *.yaml
+```
+
 ### Tiling schema
 The study area is divided into 23 tiles, each measuring 48 × 48 km. [Tile naming](https://knowledge.dea.ga.gov.au/guides/reference/collection_3_summary_grid/) follows a `x00y00` format without negative indices. In 10-m imagery this translates to `time×variables×2400×2400` pixel time series. A 2400×2400 size was found appropriate for an effective processing in a 32GB - 8 CPU configuration, with an average product delivery time of 7 minutes.
 
@@ -38,7 +46,7 @@ The composite pipeline automates the creation of 10-m monthly median mosaics of 
 - **Input**: GeoJSON configuration files define the year–month and tile code to process. *Now configured in [`./src/run_composites.py#L36`](https://github.com/fotakide/DieOffMonitoring/blob/main/src/run_composites.py#L42).*
 - **Data access**: Imagery is retrieved from the STAC catalog using [odc-stac](https://odc-stac.readthedocs.io/en/latest/), filtered by cloud cover (`≤70%`) and data quality (`nodata < 33%`).
 - **Native resolutions**: Sentinel-2 provides bands both at 10 m and 20 m resolutions. Since 10 m bands are not natively [available at 20 m](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a), we apply the `rasterio.enums.Resampling.average` method to bin the resolution to 20m. 
-  - Implementation note: *If it is applied on a subset the values may vary (due to starting pixel and shape of the raster), but if it applied on a whole granule the values are identical*. [Sen2Cor](https://step.esa.int/main/snap-supported-plugins/sen2cor/sen2cor-v2-12/) uses [`skimage.measure.block_reduce`](https://github.com/scikit-image/scikit-image/blob/v0.25.2/skimage/measure/block.py#L5-L94) (and from [docs](https://scikit-image.org/docs/0.25.x/api/skimage.measure.html#skimage.measure.block_reduce)), as it can be found in [S2 MPC L2A ATBD](https://step.esa.int/thirdparties/sen2cor/2.10.0/docs/S2-PDGS-MPC-L2A-ATBD-V2.10.0.pdf), to perform 2×2 mean aggregation (binning), as it can be found in the `L2A_Tables.py` module. This is also available in `xarray`'s [`coarsen`](https://docs.xarray.dev/en/stable/generated/xarray.DataArray.coarsen.html#xarray-dataarray-coarsen) function, which is a replica of this function as stated [in this issue](https://github.com/pydata/xarray/issues/2525). This ensures consistency with ESA’s Sen2Cor processing chain.
+  - Implementation note: *If it is applied on a subset the values may vary (due to starting pixel and shape of the raster), but if it applied on a whole granule the values are identical*. [Sen2Cor](https://step.esa.int/main/snap-supported-plugins/sen2cor/sen2cor-v2-12/) uses [`skimage.measure.block_reduce`](https://github.com/scikit-image/scikit-image/blob/v0.25.2/skimage/measure/block.py#L5-L94) (and from [docs](https://scikit-image.org/docs/0.25.x/api/skimage.measure.html#skimage.measure.block_reduce)), as it can be found in [S2 MPC L2A ATBD](https://step.esa.int/thirdparties/sen2cor/2.10.0/docs/S2-PDGS-MPC-L2A-ATBD-V2.10.0.pdf), to perform 2×2 mean aggregation (binning), as it can be found in the `L2A_Tables.py` module. This is also available in `xarray`'s [`coarsen`](https://docs.xarray.dev/en/stable/generated/xarray.DataArray.coarsen.html#xarray-dataarray-coarsen) function, which is a replica of this function as stated [in this issue](https://github.com/pydata/xarray/issues/2525). This ensures consistency with ESA's Sen2Cor processing chain.
 - **Baseline change**: Working with S2-L2A time series from MS PC requires a [baseline change](https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a#Baseline-Change) [to Sen2Cor `4.00` ](https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-2-major-products-upgrade-upcoming). For scenes after `2022-01-05` (January 25th, 2022), an offset of `-1000` is applied.
 - **Masking**: Cloud, shadow, cirrus, and snow/ice pixels are masked using the Scene Classification Layer (SCL).
 - **Spectral indices**: [NDVI](https://www.indexdatabase.de/db/i-single.php?id=58), [EVI](https://www.indexdatabase.de/db/i-single.php?id=16), and [PSRI2](https://www.indexdatabase.de/db/i-single.php?id=69) are calculated per timestamp before median temporal reduction.
@@ -51,7 +59,7 @@ The composite pipeline automates the creation of 10-m monthly median mosaics of 
 Based on expert and in-situ knowledge, as well as following visual inspection of imagery, the baseline period was defined from **2020-Q1 to 2023-Q1**. The monitoring period was defined from **2023-Q2 onwards**.
 
 ## Time series z-normalization
-In the next step, for each month from **April 2023 to November 2025** (the disturbance “monitoring” period), the values of NDVI, EVI, and PSRI2 median composite images were normalized using:
+In the next step, for each month from **April 2023 to November 2025** (the disturbance "monitoring" period), the values of NDVI, EVI, and PSRI2 median composite images were normalized using:
 
 $$
 z = \frac{x - \mu}{\sigma} \
@@ -93,8 +101,9 @@ To serve data indeced in the EODC as visualizations, datacube-ows provides the W
 
 Implementation note:
  - *Dont' forget to allow file sharing in Docker*
+ - **Volume Configuration Warning**: If Docker reports that a volume "exists but doesn't match configuration in compose file", the old volume has outdated or incorrect NAS path settings. Stop all containers, remove the old volume with `docker volume rm <volume_name>`, then run `docker compose up` to recreate it with the correct configuration. This ensures the container mounts to the correct NAS path (e.g., `DROUGHT_CHELMOS` vs. `DROUGHT`).
  - [Initialization](https://datacube-ows.readthedocs.io/en/latest/database.html#creating-or-updating-the-ows-schema):
-  1. `docker exec -it drought-ows-drought_ows-1 bash`
+  1. `docker exec -it drought-drought_ows-1 bash`
   2. `datacube system check`
     - `Valid connection:       YES`
   3. `datacube-ows-update --schema --write-role odc_phd --read-role odc_phd`
