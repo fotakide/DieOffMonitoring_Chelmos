@@ -40,9 +40,9 @@ if __name__ == "__main__":
     geojson_path = "../geojsons/znorm"
     generate_geojson_files_for_composites(
         output_dir=geojson_path,
-        tile_geojson_filepath='../anciliary/grid_20_v2.geojson',
+        tile_geojson_filepath='../anciliary/grid_20_v2_Chelmos.geojson',
         start_date=datetime.datetime(2023, 4, 1),
-        end_date=datetime.datetime(2025, 11, 30),
+        end_date=datetime.datetime(2026, 5, 31),
         prefix='znorm'
     )
     
