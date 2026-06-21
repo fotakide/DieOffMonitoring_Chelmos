@@ -1,0 +1,18 @@
+2026-06-19 11:20:44,384 - INFO - dem_indexing.py:73 - Create directories and naming conversions
+2026-06-19 11:20:44,393 - INFO - dem_indexing.py:87 - Dataset location: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/copdem/x09/y10
+2026-06-19 11:20:44,393 - INFO - dem_indexing.py:89 - Connecting to Data Cube
+2026-06-19 11:20:44,980 - INFO - dem_indexing.py:91 - postgresql+psycopg2://odc_phd:***@155.207.39.39:5432/drought_chelmos
+2026-06-19 11:20:44,981 - INFO - dem_indexing.py:93 - Sanity check that product exist
+2026-06-19 11:20:44,985 - INFO - dem_indexing.py:95 - Sanity check: PASS
+2026-06-19 11:20:44,987 - INFO - dem_indexing.py:100 - Processing tile x09y10
+2026-06-19 11:20:45,919 - INFO - dem_indexing.py:103 - Assign time range and tile ID in metadata
+2026-06-19 11:20:45,919 - INFO - dem_indexing.py:109 - Writing GTiff (COG) to disk
+2026-06-19 11:20:54,514 - INFO - dem_indexing.py:125 - Write ELEVATION -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/copdem/x09/y10/COPDEM30_x09y10_elevation.tif
+2026-06-19 11:21:03,089 - INFO - dem_indexing.py:125 - Write ASPECT -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/copdem/x09/y10/COPDEM30_x09y10_aspect.tif
+2026-06-19 11:21:03,090 - INFO - dem_indexing.py:127 - Prepare metadata YAML document
+2026-06-19 11:21:03,105 - INFO - dem_indexing.py:146 - Write metadata YAML document to disk
+2026-06-19 11:21:03,117 - INFO - dem_indexing.py:151 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:21:03,130 - INFO - dem_indexing.py:164 - Index DEM of x09y10 into datacube
+2026-06-19 11:21:03,139 - INFO - dem_indexing.py:167 - 
+2026-06-19 11:21:03,139 - INFO - dem_indexing.py:168 - ✔✔✔ COMPLETED: Tile x09y10 | In 0.31 minutes
+2026-06-19 11:21:03,139 - INFO - dem_indexing.py:169 - 

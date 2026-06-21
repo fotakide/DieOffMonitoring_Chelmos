@@ -1,0 +1,175 @@
+2026-06-21 20:37:12,762 - INFO - composites.py:102 - #######################################################################
+2026-06-21 20:37:12,762 - INFO - composites.py:104 - Processing started
+2026-06-21 20:37:12,763 - INFO - composites.py:105 -         Tile: x09_y10
+2026-06-21 20:37:12,763 - INFO - composites.py:106 -         Time: 2025-07
+2026-06-21 20:37:12,763 - INFO - composites.py:109 -                           
+2026-06-21 20:37:12,763 - INFO - composites.py:110 - Establishing connection to datacube
+2026-06-21 20:37:13,335 - INFO - composites.py:113 -                           
+2026-06-21 20:37:13,335 - INFO - composites.py:114 - Sanity test: Check if dataset already exists in the datacube
+2026-06-21 20:37:13,354 - INFO - composites.py:133 - The composite requested was not found and it will be computed
+2026-06-21 20:37:13,354 - INFO - composites.py:136 -                                  
+2026-06-21 20:37:13,354 - INFO - composites.py:137 - Initializing Dask cluster for parallelization
+2026-06-21 20:37:19,056 - INFO - composites.py:161 - Dask dashboard is available at: http://127.0.0.1:8787/status
+2026-06-21 20:37:19,057 - INFO - composites.py:164 - Create directories and naming conversions
+2026-06-21 20:37:19,063 - INFO - composites.py:177 - Dataset location: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01
+2026-06-21 20:37:19,064 - INFO - composites.py:180 -                           
+2026-06-21 20:37:19,064 - INFO - composites.py:181 - Retrieve tile geometry
+2026-06-21 20:37:19,094 - INFO - composites.py:192 - Create the Bounding Box (φ,λ)
+2026-06-21 20:37:19,094 - INFO - composites.py:198 - Create the Bounding Box (x,y)
+2026-06-21 20:37:19,095 - INFO - composites.py:211 -                           
+2026-06-21 20:37:19,095 - INFO - composites.py:212 - Connect to Planetary Computer STAC Catalog
+2026-06-21 20:37:19,704 - INFO - composites.py:220 - Search the STAC Catalog
+2026-06-21 20:37:19,836 - INFO - composites.py:232 -         Query parameters:
+2026-06-21 20:37:19,836 - INFO - composites.py:233 -             url:          https://planetarycomputer.microsoft.com/api/stac/v1/search
+2026-06-21 20:37:19,836 - INFO - composites.py:234 -             client:       microsoft-pc
+2026-06-21 20:37:19,836 - INFO - composites.py:235 -             collection:   sentinel-2-l2a
+2026-06-21 20:37:19,836 - INFO - composites.py:236 -             bbox:         (21.934886085480986, 37.792474572166405, 22.60144615074973, 38.34135632905737)
+2026-06-21 20:37:19,836 - INFO - composites.py:237 -             time range:   2025-07-01T00:00:00Z/2025-07-31T23:59:59Z
+2026-06-21 20:37:19,836 - INFO - composites.py:238 -             cloud cover:  0% - 70%
+2026-06-21 20:37:19,836 - INFO - composites.py:239 -             nodata cover: 0% - 33%
+2026-06-21 20:37:19,836 - INFO - composites.py:241 -                           
+2026-06-21 20:37:19,836 - INFO - composites.py:242 - Searching...
+2026-06-21 20:37:20,990 - INFO - composites.py:245 - Query found 47 items
+2026-06-21 20:37:21,003 - INFO - composites.py:247 - Searching for GRI REFINED scenes:
+2026-06-21 20:37:28,367 - INFO - sentinel2.py:78 - 1/47 - S2B_MSIL2A_20250731T092029_R093_T34SFH_20250731T115523 -> REFINED
+2026-06-21 20:37:35,537 - INFO - sentinel2.py:78 - 2/47 - S2B_MSIL2A_20250731T092029_R093_T34SFG_20250731T115523 -> REFINED
+2026-06-21 20:37:43,764 - INFO - sentinel2.py:78 - 3/47 - S2B_MSIL2A_20250731T092029_R093_T34SEH_20250731T115523 -> REFINED
+2026-06-21 20:37:50,986 - INFO - sentinel2.py:78 - 4/47 - S2B_MSIL2A_20250731T092029_R093_T34SEG_20250731T115523 -> REFINED
+2026-06-21 20:37:58,570 - INFO - sentinel2.py:78 - 5/47 - S2A_MSIL2A_20250728T092231_R093_T34SFH_20250728T111018 -> REFINED
+2026-06-21 20:38:06,218 - INFO - sentinel2.py:78 - 6/47 - S2A_MSIL2A_20250728T092231_R093_T34SFG_20250728T111018 -> REFINED
+2026-06-21 20:38:13,681 - INFO - sentinel2.py:78 - 7/47 - S2A_MSIL2A_20250728T092231_R093_T34SEH_20250728T111018 -> REFINED
+2026-06-21 20:38:19,828 - INFO - sentinel2.py:78 - 8/47 - S2A_MSIL2A_20250728T092231_R093_T34SEG_20250728T111018 -> REFINED
+2026-06-21 20:38:26,893 - INFO - sentinel2.py:78 - 9/47 - S2B_MSIL2A_20250728T090559_R050_T34SFG_20250728T101128 -> REFINED
+2026-06-21 20:38:33,444 - INFO - sentinel2.py:78 - 10/47 - S2C_MSIL2A_20250726T092051_R093_T34SFH_20250726T125415 -> REFINED
+2026-06-21 20:38:41,084 - INFO - sentinel2.py:78 - 11/47 - S2C_MSIL2A_20250726T092051_R093_T34SFG_20250726T125415 -> REFINED
+2026-06-21 20:38:47,432 - INFO - sentinel2.py:78 - 12/47 - S2C_MSIL2A_20250726T092051_R093_T34SEH_20250726T125415 -> REFINED
+2026-06-21 20:38:54,520 - INFO - sentinel2.py:78 - 13/47 - S2C_MSIL2A_20250726T092051_R093_T34SEG_20250726T125415 -> REFINED
+2026-06-21 20:39:01,739 - INFO - sentinel2.py:78 - 14/47 - S2A_MSIL2A_20250725T091041_R050_T34SFG_20250725T131619 -> REFINED
+2026-06-21 20:39:08,904 - INFO - sentinel2.py:78 - 15/47 - S2B_MSIL2A_20250721T092029_R093_T34SFH_20250721T120259 -> REFINED
+2026-06-21 20:39:15,268 - INFO - sentinel2.py:78 - 16/47 - S2B_MSIL2A_20250721T092029_R093_T34SFG_20250721T120259 -> REFINED
+2026-06-21 20:39:21,839 - INFO - sentinel2.py:78 - 17/47 - S2B_MSIL2A_20250721T092029_R093_T34SEH_20250721T120259 -> REFINED
+2026-06-21 20:39:27,866 - INFO - sentinel2.py:78 - 18/47 - S2B_MSIL2A_20250721T092029_R093_T34SEG_20250721T120259 -> REFINED
+2026-06-21 20:39:35,821 - INFO - sentinel2.py:78 - 19/47 - S2A_MSIL2A_20250718T092051_R093_T34SFH_20250718T125020 -> REFINED
+2026-06-21 20:39:42,297 - INFO - sentinel2.py:78 - 20/47 - S2A_MSIL2A_20250718T092051_R093_T34SFG_20250718T125020 -> REFINED
+2026-06-21 20:39:49,597 - INFO - sentinel2.py:78 - 21/47 - S2A_MSIL2A_20250718T092051_R093_T34SEH_20250718T125020 -> REFINED
+2026-06-21 20:39:56,204 - INFO - sentinel2.py:78 - 22/47 - S2A_MSIL2A_20250718T092051_R093_T34SEG_20250718T125020 -> REFINED
+2026-06-21 20:40:02,203 - INFO - sentinel2.py:78 - 23/47 - S2B_MSIL2A_20250718T090559_R050_T34SFG_20250718T120206 -> REFINED
+2026-06-21 20:40:09,317 - INFO - sentinel2.py:78 - 24/47 - S2C_MSIL2A_20250716T092051_R093_T34SFH_20250716T143214 -> REFINED
+2026-06-21 20:40:16,873 - INFO - sentinel2.py:78 - 25/47 - S2C_MSIL2A_20250716T092051_R093_T34SFG_20250716T143214 -> REFINED
+2026-06-21 20:40:24,997 - INFO - sentinel2.py:78 - 26/47 - S2C_MSIL2A_20250716T092051_R093_T34SEH_20250716T143214 -> REFINED
+2026-06-21 20:40:31,465 - INFO - sentinel2.py:78 - 27/47 - S2C_MSIL2A_20250716T092051_R093_T34SEG_20250716T143214 -> REFINED
+2026-06-21 20:40:38,115 - INFO - sentinel2.py:78 - 28/47 - S2A_MSIL2A_20250715T091331_R050_T34SFG_20250715T105310 -> REFINED
+2026-06-21 20:40:45,232 - INFO - sentinel2.py:78 - 29/47 - S2C_MSIL2A_20250713T090621_R050_T34SFG_20250713T130516 -> REFINED
+2026-06-21 20:40:52,371 - INFO - sentinel2.py:78 - 30/47 - S2B_MSIL2A_20250711T092029_R093_T34SFH_20250711T114113 -> REFINED
+2026-06-21 20:40:59,632 - INFO - sentinel2.py:78 - 31/47 - S2B_MSIL2A_20250711T092029_R093_T34SFG_20250711T114113 -> REFINED
+2026-06-21 20:41:06,935 - INFO - sentinel2.py:78 - 32/47 - S2B_MSIL2A_20250711T092029_R093_T34SEH_20250711T114113 -> REFINED
+2026-06-21 20:41:13,336 - INFO - sentinel2.py:78 - 33/47 - S2B_MSIL2A_20250711T092029_R093_T34SEG_20250711T114113 -> REFINED
+2026-06-21 20:41:21,427 - INFO - sentinel2.py:78 - 34/47 - S2A_MSIL2A_20250708T092231_R093_T34SFH_20250708T122113 -> REFINED
+2026-06-21 20:41:28,943 - INFO - sentinel2.py:78 - 35/47 - S2A_MSIL2A_20250708T092231_R093_T34SFG_20250708T124914 -> REFINED
+2026-06-21 20:41:36,334 - INFO - sentinel2.py:78 - 36/47 - S2A_MSIL2A_20250708T092231_R093_T34SEG_20250708T124914 -> REFINED
+2026-06-21 20:41:43,155 - INFO - sentinel2.py:78 - 37/47 - S2B_MSIL2A_20250708T090559_R050_T34SFG_20250708T113616 -> REFINED
+2026-06-21 20:41:49,252 - INFO - sentinel2.py:78 - 38/47 - S2C_MSIL2A_20250706T092051_R093_T34SFH_20250706T131358 -> REFINED
+2026-06-21 20:41:56,388 - INFO - sentinel2.py:78 - 39/47 - S2C_MSIL2A_20250706T092051_R093_T34SFG_20250706T131358 -> REFINED
+2026-06-21 20:42:02,522 - INFO - sentinel2.py:78 - 40/47 - S2C_MSIL2A_20250706T092051_R093_T34SEH_20250706T131358 -> REFINED
+2026-06-21 20:42:09,914 - INFO - sentinel2.py:78 - 41/47 - S2C_MSIL2A_20250706T092051_R093_T34SEG_20250706T131358 -> REFINED
+2026-06-21 20:42:17,501 - INFO - sentinel2.py:78 - 42/47 - S2A_MSIL2A_20250705T091041_R050_T34SFG_20250705T111415 -> REFINED
+2026-06-21 20:42:24,387 - INFO - sentinel2.py:78 - 43/47 - S2C_MSIL2A_20250703T090621_R050_T34SFG_20250703T145718 -> REFINED
+2026-06-21 20:42:31,850 - INFO - sentinel2.py:78 - 44/47 - S2B_MSIL2A_20250701T092029_R093_T34SFH_20250701T115535 -> REFINED
+2026-06-21 20:42:39,151 - INFO - sentinel2.py:78 - 45/47 - S2B_MSIL2A_20250701T092029_R093_T34SFG_20250701T115535 -> REFINED
+2026-06-21 20:42:46,745 - INFO - sentinel2.py:78 - 46/47 - S2B_MSIL2A_20250701T092029_R093_T34SEH_20250701T115535 -> REFINED
+2026-06-21 20:42:53,357 - INFO - sentinel2.py:78 - 47/47 - S2B_MSIL2A_20250701T092029_R093_T34SEG_20250701T115535 -> REFINED
+2026-06-21 20:42:53,398 - INFO - composites.py:250 -                                  
+2026-06-21 20:42:53,398 - INFO - composites.py:251 - 47/47 were refined by GRI.
+2026-06-21 20:42:53,398 - INFO - composites.py:263 - Looking for up to 4 cleanest images within spatiotemporal range of each MGRS tile
+2026-06-21 20:42:53,399 - INFO - composites.py:275 - Filtered cleanest scenes: Kept 16 out of 47 items. 
+2026-06-21 20:42:53,399 - INFO - composites.py:276 -         Included MGRS Tiles: ['34SEG' '34SEH' '34SFG' '34SFH']
+2026-06-21 20:42:53,399 - INFO - composites.py:277 -         Included EPSG codes: [32634]
+2026-06-21 20:42:53,399 - INFO - composites.py:279 - Selected scenes:
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2A_MSIL2A_20250708T092231_R093_T34SEG_20250708T124914
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2C_MSIL2A_20250726T092051_R093_T34SEG_20250726T125415
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2C_MSIL2A_20250706T092051_R093_T34SEG_20250706T131358
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2A_MSIL2A_20250728T092231_R093_T34SEG_20250728T111018
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2C_MSIL2A_20250706T092051_R093_T34SEH_20250706T131358
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2C_MSIL2A_20250726T092051_R093_T34SEH_20250726T125415
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2B_MSIL2A_20250721T092029_R093_T34SEH_20250721T120259
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2A_MSIL2A_20250728T092231_R093_T34SEH_20250728T111018
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2A_MSIL2A_20250725T091041_R050_T34SFG_20250725T131619
+2026-06-21 20:42:53,399 - INFO - composites.py:281 -         S2C_MSIL2A_20250713T090621_R050_T34SFG_20250713T130516
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2B_MSIL2A_20250708T090559_R050_T34SFG_20250708T113616
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2A_MSIL2A_20250715T091331_R050_T34SFG_20250715T105310
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2C_MSIL2A_20250726T092051_R093_T34SFH_20250726T125415
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2A_MSIL2A_20250728T092231_R093_T34SFH_20250728T111018
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2B_MSIL2A_20250721T092029_R093_T34SFH_20250721T120259
+2026-06-21 20:42:53,401 - INFO - composites.py:281 -         S2A_MSIL2A_20250708T092231_R093_T34SFH_20250708T122113
+2026-06-21 20:42:53,891 - INFO - sentinel2.py:154 - Matplotlib backend: Agg
+2026-06-21 20:42:54,154 - INFO - sentinel2.py:224 - Write input scenes footprint overlay: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_InDataFootprint.jpeg
+2026-06-21 20:42:54,383 - INFO - composites.py:295 -                                  
+2026-06-21 20:42:54,383 - INFO - composites.py:296 - Downstream STAC items from Planetary Computer
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:117 -                                  
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:118 - Loading bands of diferent resolutions in EPSG:32634
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:122 -     Filtering items with native UTM EPSG:32634
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:124 -     16 Items in EPSG:32634
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:131 -                        
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:132 -     Loading parameters:
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:133 -         Bands: ['B02', 'B03', 'B04']
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:134 -         Spatial resolution: 10
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:136 -         Get Assets from STAC Items
+2026-06-21 20:42:54,383 - INFO - timeseries_processing.py:47 -         Initialize the STAC client
+2026-06-21 20:42:55,462 - INFO - timeseries_processing.py:139 -         Loading 16 STAC Items....
+2026-06-21 20:42:55,744 - INFO - timeseries_processing.py:148 -         Cube has been downloaded
+2026-06-21 20:42:55,745 - INFO - timeseries_processing.py:158 -         Fix order of dimensions
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:163 -         Append bands to the band-list of EPSG:32634
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:131 -                        
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:132 -     Loading parameters:
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:133 -         Bands: ['B05', 'B07', 'B8A', 'SCL']
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:134 -         Spatial resolution: 20
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:136 -         Get Assets from STAC Items
+2026-06-21 20:42:55,747 - INFO - timeseries_processing.py:47 -         Initialize the STAC client
+2026-06-21 20:42:56,839 - INFO - timeseries_processing.py:139 -         Loading 16 STAC Items....
+2026-06-21 20:42:57,100 - INFO - timeseries_processing.py:148 -         Cube has been downloaded
+2026-06-21 20:42:57,101 - INFO - timeseries_processing.py:151 -         Reproject to pseudo-upsample 20m bands to 10m by Resampling.bilinear and shape matching with odc.geo.GeoBox
+2026-06-21 20:42:57,165 - INFO - timeseries_processing.py:163 -         Append bands to the band-list of EPSG:32634
+2026-06-21 20:42:57,165 - INFO - timeseries_processing.py:167 -                        
+2026-06-21 20:42:57,165 - INFO - timeseries_processing.py:168 -     Merging bands in a single dataset
+2026-06-21 20:42:57,165 - INFO - timeseries_processing.py:169 -     Ensure all partial datasets are at (x=10, y=-10) resolution
+2026-06-21 20:42:57,166 - INFO - timeseries_processing.py:173 -     Clip to the intersection of indexes
+2026-06-21 20:42:58,998 - INFO - timeseries_processing.py:182 -     Make a list of bands to merge
+2026-06-21 20:42:59,001 - INFO - timeseries_processing.py:186 -     Merge on intersection
+2026-06-21 20:42:59,004 - INFO - timeseries_processing.py:194 -     Apply masks on clouds, shadows, thin cirrus, and snow/ice
+2026-06-21 20:42:59,004 - INFO - sentinel2.py:122 -                Masking bits: [3, 7, 8, 9, 10, 11]
+2026-06-21 20:42:59,024 - INFO - composites.py:305 - Reproject from UTM Zone to Tile geometry -> CRS(EPSG:32634), Resampling.bilinear
+2026-06-21 20:42:59,973 - INFO - composites.py:308 -     New shape of datasets: Shape2d(x=4800, y=4800)
+2026-06-21 20:43:00,671 - INFO - composites.py:327 - Scale SR to Sen2Cor Baseline 4.00 - Subtract 1000 in dates post 2022-01-25
+2026-06-21 20:43:00,692 - INFO - composites.py:340 - Creating preview plot of input scenes
+2026-06-21 20:51:23,313 - INFO - timeseries_processing.py:356 - Saved preview for 'B04' to //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_InDataPreview.jpeg
+2026-06-21 20:51:23,334 - INFO - composites.py:346 - Clip value range
+2026-06-21 20:51:23,352 - INFO - composites.py:355 -                           
+2026-06-21 20:51:23,352 - INFO - composites.py:356 - Computing spectral indices:
+2026-06-21 20:51:23,352 - INFO - composites.py:359 -     EVI...
+2026-06-21 20:51:23,368 - INFO - composites.py:361 -     NDVI...
+2026-06-21 20:51:23,372 - INFO - composites.py:363 -     PSRI2...
+2026-06-21 20:51:23,375 - INFO - composites.py:366 - Clip to typical value range
+2026-06-21 20:51:23,388 - INFO - composites.py:373 - Reducing to median value temporal composite
+2026-06-21 20:55:22,599 - INFO - composites.py:398 - Scale and Define data types & nodata per band
+2026-06-21 20:55:23,071 - INFO - composites.py:419 - Assign time range and tile ID in metadata
+2026-06-21 20:55:23,071 - INFO - composites.py:427 - Write bands to raster COG files
+2026-06-21 20:55:31,908 - INFO - composites.py:440 - Write B02 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B02.tif
+2026-06-21 20:55:40,771 - INFO - composites.py:440 - Write B03 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B03.tif
+2026-06-21 20:55:49,697 - INFO - composites.py:440 - Write B04 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B04.tif
+2026-06-21 20:55:58,508 - INFO - composites.py:440 - Write B05 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B05.tif
+2026-06-21 20:56:07,199 - INFO - composites.py:440 - Write B07 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B07.tif
+2026-06-21 20:56:15,995 - INFO - composites.py:440 - Write B8A -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_B8A.tif
+2026-06-21 20:56:24,583 - INFO - composites.py:440 - Write EVI -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_EVI.tif
+2026-06-21 20:56:33,435 - INFO - composites.py:440 - Write NDVI -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_NDVI.tif
+2026-06-21 20:56:41,858 - INFO - composites.py:440 - Write PSRI2 -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2025/07/01/S2L2A_medcomp_x09y10_202507_PSRI2.tif
+2026-06-21 20:56:41,858 - INFO - composites.py:444 - Prepare metadata YAML document
+2026-06-21 20:56:43,092 - INFO - composites.py:466 - Write metadata YAML document to disk
+2026-06-21 20:56:43,123 - INFO - composites.py:471 - Create datacube.model.Dataset from eo3 metadata
+2026-06-21 20:56:43,140 - INFO - composites.py:484 - Index to datacube
+2026-06-21 20:56:43,140 - INFO - _datasets.py:191 - Indexing 49ebb001-f8ad-4289-a64f-f4f39c812d29
+2026-06-21 20:56:43,164 - INFO - composites.py:487 - 
+2026-06-21 20:56:43,164 - INFO - composites.py:488 -              ✔✔✔ COMPLETED: Tile x09_y10 | Time: 2025-07 | In 19.51 minutes
+2026-06-21 20:56:43,164 - INFO - composites.py:489 - 
+2026-06-21 20:56:43,164 - INFO - composites.py:497 - Closing Dask client
+2026-06-21 20:56:43,306 - INFO - composites.py:501 - Closing Dask cluster
+2026-06-21 20:56:43,307 - INFO - composites.py:502 - #######################################################################

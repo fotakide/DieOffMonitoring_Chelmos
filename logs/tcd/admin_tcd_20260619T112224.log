@@ -1,0 +1,1157 @@
+2026-06-19 11:22:25,115 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00.zip
+2026-06-19 11:22:25,115 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00
+2026-06-19 11:22:25,115 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00
+2026-06-19 11:22:25,168 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:25,168 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:25,235 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:25,272 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:25,288 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:25,300 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00 into datacube
+2026-06-19 11:22:25,300 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:25,300 - INFO - _datasets.py:191 - Indexing f4c53290-7992-46e9-84e3-fbb1eca362e0
+2026-06-19 11:22:25,307 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:25,307 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E50N18_03035_V01_R00 | In 0.01 minutes
+2026-06-19 11:22:25,307 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:25,310 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00.zip
+2026-06-19 11:22:25,310 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00
+2026-06-19 11:22:25,310 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00
+2026-06-19 11:22:25,476 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:25,476 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:25,513 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:25,521 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:25,533 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:25,536 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00 into datacube
+2026-06-19 11:22:25,536 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:25,536 - INFO - _datasets.py:191 - Indexing 056a8eca-e1a0-43d9-9c4d-f49c2a6d2c8b
+2026-06-19 11:22:25,541 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:25,541 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E50N19_03035_V01_R00 | In 0.02 minutes
+2026-06-19 11:22:25,541 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:25,544 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00.zip
+2026-06-19 11:22:25,544 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00
+2026-06-19 11:22:25,544 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00
+2026-06-19 11:22:25,813 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:25,813 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:25,854 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:25,861 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:25,873 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:25,876 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00 into datacube
+2026-06-19 11:22:25,876 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:25,876 - INFO - _datasets.py:191 - Indexing 55bb6db7-c045-4dfa-9a97-ffc5d745ac84
+2026-06-19 11:22:25,880 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:25,880 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E50N21_03035_V01_R00 | In 0.02 minutes
+2026-06-19 11:22:25,880 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:25,884 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00.zip
+2026-06-19 11:22:25,884 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00
+2026-06-19 11:22:25,884 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00
+2026-06-19 11:22:25,969 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:25,969 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:26,005 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:26,012 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:26,025 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:26,029 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00 into datacube
+2026-06-19 11:22:26,029 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:26,029 - INFO - _datasets.py:191 - Indexing 010dc046-c797-4bc0-acd8-66229476b118
+2026-06-19 11:22:26,035 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:26,035 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E51N18_03035_V01_R00 | In 0.02 minutes
+2026-06-19 11:22:26,035 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:26,038 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00.zip
+2026-06-19 11:22:26,038 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00
+2026-06-19 11:22:26,038 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00
+2026-06-19 11:22:26,402 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:26,402 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:26,439 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:26,447 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:26,459 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:26,463 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00 into datacube
+2026-06-19 11:22:26,463 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:26,463 - INFO - _datasets.py:191 - Indexing bdbf171c-757d-48d4-a94a-c2e81ad13ebc
+2026-06-19 11:22:26,468 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:26,468 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E51N19_03035_V01_R00 | In 0.03 minutes
+2026-06-19 11:22:26,468 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:26,469 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00.zip
+2026-06-19 11:22:26,470 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00
+2026-06-19 11:22:26,470 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00
+2026-06-19 11:22:27,034 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:27,034 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:27,072 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:27,081 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:27,094 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:27,097 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00 into datacube
+2026-06-19 11:22:27,097 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:27,097 - INFO - _datasets.py:191 - Indexing 8e7f6283-84c4-4322-8664-5fd5eef6e51c
+2026-06-19 11:22:27,102 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:27,102 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E51N20_03035_V01_R00 | In 0.04 minutes
+2026-06-19 11:22:27,102 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:27,105 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00.zip
+2026-06-19 11:22:27,106 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00
+2026-06-19 11:22:27,106 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00
+2026-06-19 11:22:27,750 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:27,750 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:27,791 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:27,799 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:27,812 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:27,815 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00 into datacube
+2026-06-19 11:22:27,816 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:27,816 - INFO - _datasets.py:191 - Indexing 1a345fbe-67b0-440e-b7a3-5e7eeaf44b2c
+2026-06-19 11:22:27,820 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:27,820 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E51N21_03035_V01_R00 | In 0.05 minutes
+2026-06-19 11:22:27,820 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:27,823 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00.zip
+2026-06-19 11:22:27,823 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00
+2026-06-19 11:22:27,823 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00
+2026-06-19 11:22:27,879 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:27,879 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:27,915 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:27,923 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:27,936 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:27,939 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00 into datacube
+2026-06-19 11:22:27,939 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:27,939 - INFO - _datasets.py:191 - Indexing 352926e9-7c1a-4f63-86ce-a4055b9fc0e9
+2026-06-19 11:22:27,943 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:27,943 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N16_03035_V01_R00 | In 0.06 minutes
+2026-06-19 11:22:27,943 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:27,947 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00.zip
+2026-06-19 11:22:27,947 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00
+2026-06-19 11:22:27,947 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00
+2026-06-19 11:22:28,084 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:28,084 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:28,119 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:28,127 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:28,139 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:28,142 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00 into datacube
+2026-06-19 11:22:28,142 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:28,143 - INFO - _datasets.py:191 - Indexing 5c163363-362f-497c-9fe6-e686d7b350f1
+2026-06-19 11:22:28,147 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:28,147 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N17_03035_V01_R00 | In 0.06 minutes
+2026-06-19 11:22:28,147 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:28,150 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00.zip
+2026-06-19 11:22:28,150 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00
+2026-06-19 11:22:28,150 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00
+2026-06-19 11:22:28,623 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:28,623 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:28,659 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:28,666 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:28,680 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:28,683 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00 into datacube
+2026-06-19 11:22:28,683 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:28,683 - INFO - _datasets.py:191 - Indexing f81bcf9e-5127-4386-b6ad-940a56f968d1
+2026-06-19 11:22:28,687 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:28,687 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N18_03035_V01_R00 | In 0.07 minutes
+2026-06-19 11:22:28,687 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:28,690 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00.zip
+2026-06-19 11:22:28,690 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00
+2026-06-19 11:22:28,690 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00
+2026-06-19 11:22:29,531 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:29,531 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:29,569 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:29,576 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:29,590 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:29,592 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00 into datacube
+2026-06-19 11:22:29,592 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:29,593 - INFO - _datasets.py:191 - Indexing 27d1334f-760f-4886-9b58-62896fc7a832
+2026-06-19 11:22:29,597 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:29,597 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N19_03035_V01_R00 | In 0.08 minutes
+2026-06-19 11:22:29,597 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:29,600 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00.zip
+2026-06-19 11:22:29,600 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00
+2026-06-19 11:22:29,600 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00
+2026-06-19 11:22:30,241 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:30,241 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:30,279 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:30,287 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:30,300 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:30,304 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00 into datacube
+2026-06-19 11:22:30,304 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:30,304 - INFO - _datasets.py:191 - Indexing 2c4da58e-9230-4818-80b0-a3b7be966025
+2026-06-19 11:22:30,308 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:30,308 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N20_03035_V01_R00 | In 0.09 minutes
+2026-06-19 11:22:30,308 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:30,312 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00.zip
+2026-06-19 11:22:30,312 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00
+2026-06-19 11:22:30,312 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00
+2026-06-19 11:22:30,985 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:30,985 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:31,024 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:31,032 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:31,045 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:31,048 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00 into datacube
+2026-06-19 11:22:31,048 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:31,049 - INFO - _datasets.py:191 - Indexing 18d20dce-a694-4273-98d5-738a9700083a
+2026-06-19 11:22:31,053 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:31,053 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E52N21_03035_V01_R00 | In 0.11 minutes
+2026-06-19 11:22:31,053 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:31,058 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00.zip
+2026-06-19 11:22:31,058 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00
+2026-06-19 11:22:31,058 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00
+2026-06-19 11:22:31,103 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:31,103 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:31,137 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:31,144 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:31,158 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:31,161 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00 into datacube
+2026-06-19 11:22:31,161 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:31,161 - INFO - _datasets.py:191 - Indexing 9ec2be7e-a481-4814-8271-6e17c81c94cb
+2026-06-19 11:22:31,165 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:31,165 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N15_03035_V01_R00 | In 0.11 minutes
+2026-06-19 11:22:31,165 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:31,169 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00.zip
+2026-06-19 11:22:31,169 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00
+2026-06-19 11:22:31,169 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00
+2026-06-19 11:22:31,594 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:31,594 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:31,630 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:31,638 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:31,651 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:31,654 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00 into datacube
+2026-06-19 11:22:31,654 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:31,654 - INFO - _datasets.py:191 - Indexing 19051add-ff2a-453d-927f-16c32ee946c0
+2026-06-19 11:22:31,660 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:31,660 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N16_03035_V01_R00 | In 0.12 minutes
+2026-06-19 11:22:31,660 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:31,663 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00.zip
+2026-06-19 11:22:31,663 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00
+2026-06-19 11:22:31,663 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00
+2026-06-19 11:22:32,273 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:32,273 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:32,318 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:32,326 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:32,340 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:32,343 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00 into datacube
+2026-06-19 11:22:32,343 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:32,343 - INFO - _datasets.py:191 - Indexing b2eafc3c-ed78-4037-a409-dedd64541f54
+2026-06-19 11:22:32,347 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:32,347 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N17_03035_V01_R00 | In 0.13 minutes
+2026-06-19 11:22:32,347 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:32,350 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00.zip
+2026-06-19 11:22:32,351 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00
+2026-06-19 11:22:32,351 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00
+2026-06-19 11:22:33,147 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:33,147 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:33,183 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:33,191 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:33,205 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:33,208 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00 into datacube
+2026-06-19 11:22:33,208 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:33,208 - INFO - _datasets.py:191 - Indexing 5e40cb5b-0673-4368-8936-9d0dbf3e0dba
+2026-06-19 11:22:33,213 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:33,213 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N18_03035_V01_R00 | In 0.14 minutes
+2026-06-19 11:22:33,213 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:33,217 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00.zip
+2026-06-19 11:22:33,217 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00
+2026-06-19 11:22:33,217 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00
+2026-06-19 11:22:33,717 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:33,717 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:33,762 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:33,769 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:33,780 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:33,785 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00 into datacube
+2026-06-19 11:22:33,785 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:33,785 - INFO - _datasets.py:191 - Indexing 431a3122-ae9e-47f9-a6d3-4bb61afbaff4
+2026-06-19 11:22:33,789 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:33,789 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N19_03035_V01_R00 | In 0.15 minutes
+2026-06-19 11:22:33,789 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:33,793 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00.zip
+2026-06-19 11:22:33,793 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00
+2026-06-19 11:22:33,793 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00
+2026-06-19 11:22:34,378 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:34,378 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:34,413 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:34,421 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:34,434 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:34,437 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00 into datacube
+2026-06-19 11:22:34,437 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:34,437 - INFO - _datasets.py:191 - Indexing f8a886ac-ee36-4b39-918a-eff90759b9c5
+2026-06-19 11:22:34,442 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:34,442 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N20_03035_V01_R00 | In 0.16 minutes
+2026-06-19 11:22:34,442 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:34,444 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00.zip
+2026-06-19 11:22:34,444 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00
+2026-06-19 11:22:34,444 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00
+2026-06-19 11:22:35,165 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:35,165 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:35,200 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:35,208 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:35,220 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:35,223 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00 into datacube
+2026-06-19 11:22:35,223 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:35,223 - INFO - _datasets.py:191 - Indexing fa3f898a-cc81-4519-877c-7d4be3d9df76
+2026-06-19 11:22:35,227 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:35,227 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E53N21_03035_V01_R00 | In 0.18 minutes
+2026-06-19 11:22:35,227 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:35,230 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00.zip
+2026-06-19 11:22:35,231 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00
+2026-06-19 11:22:35,231 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00
+2026-06-19 11:22:35,309 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:35,310 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:35,347 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:35,354 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:35,364 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:35,367 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00 into datacube
+2026-06-19 11:22:35,367 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:35,367 - INFO - _datasets.py:191 - Indexing 4009c092-abb3-44a0-928f-0bfe4af05276
+2026-06-19 11:22:35,372 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:35,372 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N15_03035_V01_R00 | In 0.18 minutes
+2026-06-19 11:22:35,372 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:35,374 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00.zip
+2026-06-19 11:22:35,374 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00
+2026-06-19 11:22:35,374 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00
+2026-06-19 11:22:35,903 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:35,903 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:35,938 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:35,946 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:35,959 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:35,962 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00 into datacube
+2026-06-19 11:22:35,962 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:35,962 - INFO - _datasets.py:191 - Indexing 25f69822-8201-4850-8f84-69dfe5be0716
+2026-06-19 11:22:35,966 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:35,966 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N16_03035_V01_R00 | In 0.19 minutes
+2026-06-19 11:22:35,966 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:35,969 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00.zip
+2026-06-19 11:22:35,969 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00
+2026-06-19 11:22:35,969 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00
+2026-06-19 11:22:36,475 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:36,475 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:36,513 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:36,524 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:36,535 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:36,538 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00 into datacube
+2026-06-19 11:22:36,539 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:36,539 - INFO - _datasets.py:191 - Indexing d439a0fd-c8eb-4eec-87a5-3302f42a3fd8
+2026-06-19 11:22:36,542 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:36,543 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N17_03035_V01_R00 | In 0.2 minutes
+2026-06-19 11:22:36,543 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:36,547 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00.zip
+2026-06-19 11:22:36,548 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00
+2026-06-19 11:22:36,548 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00
+2026-06-19 11:22:37,138 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:37,138 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:37,177 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:37,185 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:37,195 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:37,199 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00 into datacube
+2026-06-19 11:22:37,199 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:37,199 - INFO - _datasets.py:191 - Indexing 5bfb5db2-8353-4103-a1bf-715456961a5b
+2026-06-19 11:22:37,205 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:37,205 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N18_03035_V01_R00 | In 0.21 minutes
+2026-06-19 11:22:37,205 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:37,209 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00.zip
+2026-06-19 11:22:37,209 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00
+2026-06-19 11:22:37,209 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00
+2026-06-19 11:22:37,428 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:37,428 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:37,464 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:37,472 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:37,485 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:37,488 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00 into datacube
+2026-06-19 11:22:37,488 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:37,489 - INFO - _datasets.py:191 - Indexing 679fac93-3dbd-40aa-aa89-df4e7fbf403c
+2026-06-19 11:22:37,493 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:37,493 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N19_03035_V01_R00 | In 0.21 minutes
+2026-06-19 11:22:37,493 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:37,495 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00.zip
+2026-06-19 11:22:37,495 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00
+2026-06-19 11:22:37,495 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00
+2026-06-19 11:22:37,963 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:37,963 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:38,001 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:38,010 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:38,023 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:38,026 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00 into datacube
+2026-06-19 11:22:38,026 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:38,026 - INFO - _datasets.py:191 - Indexing dad39267-4af1-422a-845b-b89d23cc3c75
+2026-06-19 11:22:38,031 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:38,031 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N20_03035_V01_R00 | In 0.22 minutes
+2026-06-19 11:22:38,031 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:38,034 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00.zip
+2026-06-19 11:22:38,034 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00
+2026-06-19 11:22:38,034 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00
+2026-06-19 11:22:38,883 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:38,883 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:38,920 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:38,928 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:38,941 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:38,944 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00 into datacube
+2026-06-19 11:22:38,944 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:38,945 - INFO - _datasets.py:191 - Indexing 51645f1e-f4d7-485f-aff0-82a41314d798
+2026-06-19 11:22:38,949 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:38,949 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N21_03035_V01_R00 | In 0.24 minutes
+2026-06-19 11:22:38,949 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:38,951 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00.zip
+2026-06-19 11:22:38,951 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00
+2026-06-19 11:22:38,951 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00
+2026-06-19 11:22:39,762 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:39,762 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:39,807 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:39,816 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:39,829 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:39,834 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00 into datacube
+2026-06-19 11:22:39,834 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:39,834 - INFO - _datasets.py:191 - Indexing c402e5ab-98e2-43f7-9b41-100fafa8ab4b
+2026-06-19 11:22:39,839 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:39,839 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E54N22_03035_V01_R00 | In 0.25 minutes
+2026-06-19 11:22:39,839 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:39,843 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00.zip
+2026-06-19 11:22:39,843 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00
+2026-06-19 11:22:39,843 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00
+2026-06-19 11:22:39,988 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:39,988 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:40,027 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:40,035 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:40,047 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:40,050 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00 into datacube
+2026-06-19 11:22:40,051 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:40,051 - INFO - _datasets.py:191 - Indexing 952202f5-09e2-4784-9bc9-87474378adf6
+2026-06-19 11:22:40,055 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:40,056 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N14_03035_V01_R00 | In 0.26 minutes
+2026-06-19 11:22:40,056 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:40,060 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00.zip
+2026-06-19 11:22:40,060 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00
+2026-06-19 11:22:40,060 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00
+2026-06-19 11:22:40,107 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:40,107 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:40,147 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:40,154 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:40,165 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:40,168 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00 into datacube
+2026-06-19 11:22:40,168 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:40,168 - INFO - _datasets.py:191 - Indexing 79c5fa55-a8a6-40e5-9229-f50480e42119
+2026-06-19 11:22:40,174 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:40,174 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N15_03035_V01_R00 | In 0.26 minutes
+2026-06-19 11:22:40,174 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:40,176 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00.zip
+2026-06-19 11:22:40,177 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00
+2026-06-19 11:22:40,177 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00
+2026-06-19 11:22:40,232 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:40,232 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:40,274 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:40,283 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:40,295 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:40,300 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00 into datacube
+2026-06-19 11:22:40,300 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:40,301 - INFO - _datasets.py:191 - Indexing 9fc29750-62a1-4907-9b3e-d73d3ea48ddb
+2026-06-19 11:22:40,305 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:40,306 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N16_03035_V01_R00 | In 0.26 minutes
+2026-06-19 11:22:40,306 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:40,309 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00.zip
+2026-06-19 11:22:40,309 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00
+2026-06-19 11:22:40,309 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00
+2026-06-19 11:22:40,557 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:40,557 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:40,593 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:40,602 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:40,614 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:40,618 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00 into datacube
+2026-06-19 11:22:40,618 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:40,618 - INFO - _datasets.py:191 - Indexing 79700d43-5e77-4278-ba97-74fd8c0182f3
+2026-06-19 11:22:40,622 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:40,622 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N17_03035_V01_R00 | In 0.27 minutes
+2026-06-19 11:22:40,622 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:40,625 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00.zip
+2026-06-19 11:22:40,625 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00
+2026-06-19 11:22:40,626 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00
+2026-06-19 11:22:40,881 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:40,882 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:40,921 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:40,930 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:40,941 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:40,945 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00 into datacube
+2026-06-19 11:22:40,945 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:40,945 - INFO - _datasets.py:191 - Indexing b38f4fb1-7738-46da-ad6a-a1b14866d7d4
+2026-06-19 11:22:40,952 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:40,952 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N18_03035_V01_R00 | In 0.27 minutes
+2026-06-19 11:22:40,952 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:40,955 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00.zip
+2026-06-19 11:22:40,955 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00
+2026-06-19 11:22:40,955 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00
+2026-06-19 11:22:41,028 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:41,028 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:41,071 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:41,079 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:41,092 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:41,095 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00 into datacube
+2026-06-19 11:22:41,096 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:41,096 - INFO - _datasets.py:191 - Indexing 83253195-7583-4b31-b3a3-cb20b77ff6ff
+2026-06-19 11:22:41,101 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:41,101 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N19_03035_V01_R00 | In 0.27 minutes
+2026-06-19 11:22:41,101 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:41,105 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00.zip
+2026-06-19 11:22:41,105 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00
+2026-06-19 11:22:41,105 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00
+2026-06-19 11:22:41,265 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:41,265 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:41,303 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:41,311 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:41,324 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:41,327 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00 into datacube
+2026-06-19 11:22:41,327 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:41,328 - INFO - _datasets.py:191 - Indexing 5edd587b-3cd0-4dcf-b881-4ab166ee0d15
+2026-06-19 11:22:41,332 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:41,332 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N20_03035_V01_R00 | In 0.28 minutes
+2026-06-19 11:22:41,332 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:41,335 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00.zip
+2026-06-19 11:22:41,335 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00
+2026-06-19 11:22:41,335 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00
+2026-06-19 11:22:42,289 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:42,289 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:42,327 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:42,335 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:42,347 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:42,350 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00 into datacube
+2026-06-19 11:22:42,350 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:42,351 - INFO - _datasets.py:191 - Indexing b5a7aaac-09ac-4dc4-828a-7dba4ebe9770
+2026-06-19 11:22:42,355 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:42,355 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N21_03035_V01_R00 | In 0.3 minutes
+2026-06-19 11:22:42,355 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:42,358 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00.zip
+2026-06-19 11:22:42,358 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00
+2026-06-19 11:22:42,358 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00
+2026-06-19 11:22:42,992 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:42,992 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,042 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,050 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,066 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,070 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00 into datacube
+2026-06-19 11:22:43,070 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,070 - INFO - _datasets.py:191 - Indexing 288432af-98f9-4ac0-8613-43f556d245ba
+2026-06-19 11:22:43,075 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,075 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E55N22_03035_V01_R00 | In 0.31 minutes
+2026-06-19 11:22:43,075 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,079 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00.zip
+2026-06-19 11:22:43,079 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00
+2026-06-19 11:22:43,080 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00
+2026-06-19 11:22:43,299 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,299 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,343 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,351 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,362 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,366 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00 into datacube
+2026-06-19 11:22:43,366 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,366 - INFO - _datasets.py:191 - Indexing 71befd19-1559-4bd1-87a2-93cacb4f5f62
+2026-06-19 11:22:43,371 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,371 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N14_03035_V01_R00 | In 0.31 minutes
+2026-06-19 11:22:43,371 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,373 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00.zip
+2026-06-19 11:22:43,373 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00
+2026-06-19 11:22:43,373 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00
+2026-06-19 11:22:43,432 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,432 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,474 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,481 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,496 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,500 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00 into datacube
+2026-06-19 11:22:43,500 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,500 - INFO - _datasets.py:191 - Indexing 4af356fd-b4b2-4c6e-bc0b-1f6937e40153
+2026-06-19 11:22:43,505 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,505 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N15_03035_V01_R00 | In 0.31 minutes
+2026-06-19 11:22:43,505 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,509 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00.zip
+2026-06-19 11:22:43,509 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00
+2026-06-19 11:22:43,509 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00
+2026-06-19 11:22:43,578 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,578 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,619 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,628 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,644 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,649 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00 into datacube
+2026-06-19 11:22:43,649 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,649 - INFO - _datasets.py:191 - Indexing 6b9fd256-e658-403a-bdd5-0a8c3a9f43f1
+2026-06-19 11:22:43,654 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,654 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N16_03035_V01_R00 | In 0.32 minutes
+2026-06-19 11:22:43,654 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,658 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00.zip
+2026-06-19 11:22:43,658 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00
+2026-06-19 11:22:43,658 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00
+2026-06-19 11:22:43,728 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,728 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,769 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,777 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,788 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,791 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00 into datacube
+2026-06-19 11:22:43,791 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,791 - INFO - _datasets.py:191 - Indexing df014072-a59c-47ce-bfb6-e249de453436
+2026-06-19 11:22:43,796 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,796 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N17_03035_V01_R00 | In 0.32 minutes
+2026-06-19 11:22:43,796 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,800 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00.zip
+2026-06-19 11:22:43,800 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00
+2026-06-19 11:22:43,800 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00
+2026-06-19 11:22:43,846 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,846 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,883 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:43,890 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:43,902 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:43,906 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00 into datacube
+2026-06-19 11:22:43,906 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:43,906 - INFO - _datasets.py:191 - Indexing 827946dc-b7ef-4d11-84ea-2e69aebd8810
+2026-06-19 11:22:43,911 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:43,911 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N18_03035_V01_R00 | In 0.32 minutes
+2026-06-19 11:22:43,911 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:43,915 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00.zip
+2026-06-19 11:22:43,915 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00
+2026-06-19 11:22:43,915 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00
+2026-06-19 11:22:43,962 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:43,962 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:43,999 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:44,007 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:44,019 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:44,023 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00 into datacube
+2026-06-19 11:22:44,023 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:44,023 - INFO - _datasets.py:191 - Indexing 54a4e2b3-7ccd-4315-bf2c-ed3311e8f107
+2026-06-19 11:22:44,031 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:44,031 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N19_03035_V01_R00 | In 0.32 minutes
+2026-06-19 11:22:44,031 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:44,034 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00.zip
+2026-06-19 11:22:44,035 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00
+2026-06-19 11:22:44,035 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00
+2026-06-19 11:22:44,120 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:44,120 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:44,163 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:44,171 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:44,184 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:44,187 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00 into datacube
+2026-06-19 11:22:44,188 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:44,188 - INFO - _datasets.py:191 - Indexing 74f66602-933c-48eb-b9b9-606851987ca2
+2026-06-19 11:22:44,192 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:44,192 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N20_03035_V01_R00 | In 0.33 minutes
+2026-06-19 11:22:44,192 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:44,196 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00.zip
+2026-06-19 11:22:44,196 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00
+2026-06-19 11:22:44,196 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00
+2026-06-19 11:22:44,910 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:44,910 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:44,951 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:44,961 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:44,974 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:44,978 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00 into datacube
+2026-06-19 11:22:44,978 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:44,978 - INFO - _datasets.py:191 - Indexing 2e441d21-4467-48f2-a6cb-6073f6dbcf11
+2026-06-19 11:22:44,982 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:44,982 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N21_03035_V01_R00 | In 0.34 minutes
+2026-06-19 11:22:44,982 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:44,987 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00.zip
+2026-06-19 11:22:44,987 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00
+2026-06-19 11:22:44,987 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00
+2026-06-19 11:22:45,371 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:45,371 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:45,417 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:45,425 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:45,437 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:45,441 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00 into datacube
+2026-06-19 11:22:45,441 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:45,441 - INFO - _datasets.py:191 - Indexing d929a475-f7a5-48ed-93d1-b98b50ef9eaa
+2026-06-19 11:22:45,446 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:45,446 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E56N22_03035_V01_R00 | In 0.35 minutes
+2026-06-19 11:22:45,446 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:45,450 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00.zip
+2026-06-19 11:22:45,450 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00
+2026-06-19 11:22:45,450 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00
+2026-06-19 11:22:45,654 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:45,654 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:45,690 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:45,697 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:45,710 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:45,713 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00 into datacube
+2026-06-19 11:22:45,713 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:45,714 - INFO - _datasets.py:191 - Indexing 5d791f2b-cdc9-46ae-9336-e952313b56e9
+2026-06-19 11:22:45,718 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:45,718 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N14_03035_V01_R00 | In 0.35 minutes
+2026-06-19 11:22:45,718 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:45,721 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00.zip
+2026-06-19 11:22:45,721 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00
+2026-06-19 11:22:45,721 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00
+2026-06-19 11:22:45,789 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:45,789 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:45,829 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:45,837 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:45,850 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:45,853 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00 into datacube
+2026-06-19 11:22:45,853 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:45,854 - INFO - _datasets.py:191 - Indexing d7d20306-020d-4c1a-b2e2-4aa6f63fe66e
+2026-06-19 11:22:45,861 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:45,861 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N15_03035_V01_R00 | In 0.35 minutes
+2026-06-19 11:22:45,861 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:45,863 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00.zip
+2026-06-19 11:22:45,863 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00
+2026-06-19 11:22:45,863 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00
+2026-06-19 11:22:45,916 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:45,916 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:45,953 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:45,960 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:45,972 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:45,976 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00 into datacube
+2026-06-19 11:22:45,976 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:45,976 - INFO - _datasets.py:191 - Indexing c41575f6-e7a8-41da-a91c-100a5c908f40
+2026-06-19 11:22:45,980 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:45,980 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N16_03035_V01_R00 | In 0.36 minutes
+2026-06-19 11:22:45,980 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:45,984 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00.zip
+2026-06-19 11:22:45,984 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00
+2026-06-19 11:22:45,984 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00
+2026-06-19 11:22:46,089 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:46,090 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:46,127 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:46,135 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:46,151 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:46,154 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00 into datacube
+2026-06-19 11:22:46,154 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:46,154 - INFO - _datasets.py:191 - Indexing 281ac318-b32c-4da0-a38b-cf6c724a31aa
+2026-06-19 11:22:46,158 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:46,158 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N17_03035_V01_R00 | In 0.36 minutes
+2026-06-19 11:22:46,158 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:46,161 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00.zip
+2026-06-19 11:22:46,161 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00
+2026-06-19 11:22:46,161 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00
+2026-06-19 11:22:46,378 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:46,378 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:46,414 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:46,422 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:46,434 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:46,437 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00 into datacube
+2026-06-19 11:22:46,437 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:46,437 - INFO - _datasets.py:191 - Indexing 8f6fc713-fa45-4067-8a85-2efd0d3c2356
+2026-06-19 11:22:46,444 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:46,444 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N18_03035_V01_R00 | In 0.36 minutes
+2026-06-19 11:22:46,444 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:46,446 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00.zip
+2026-06-19 11:22:46,446 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00
+2026-06-19 11:22:46,446 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00
+2026-06-19 11:22:46,889 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:46,889 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:46,924 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:46,931 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:46,944 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:46,947 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00 into datacube
+2026-06-19 11:22:46,947 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:46,947 - INFO - _datasets.py:191 - Indexing 31fe0efe-309a-45e0-b98d-292bb981c9ef
+2026-06-19 11:22:46,951 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:46,951 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N19_03035_V01_R00 | In 0.37 minutes
+2026-06-19 11:22:46,951 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:46,956 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00.zip
+2026-06-19 11:22:46,956 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00
+2026-06-19 11:22:46,956 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00
+2026-06-19 11:22:47,595 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:47,595 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:47,631 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:47,640 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:47,654 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:47,657 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00 into datacube
+2026-06-19 11:22:47,657 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:47,657 - INFO - _datasets.py:191 - Indexing 7b8e261b-ae23-4a08-96de-e5b968280541
+2026-06-19 11:22:47,661 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:47,662 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N20_03035_V01_R00 | In 0.38 minutes
+2026-06-19 11:22:47,662 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:47,666 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00.zip
+2026-06-19 11:22:47,666 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00
+2026-06-19 11:22:47,666 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00
+2026-06-19 11:22:47,890 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:47,890 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:47,926 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:47,934 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:47,945 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:47,949 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00 into datacube
+2026-06-19 11:22:47,949 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:47,950 - INFO - _datasets.py:191 - Indexing b6f8a221-72bc-482b-9454-f4ecbd5942e5
+2026-06-19 11:22:47,955 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:47,955 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N21_03035_V01_R00 | In 0.39 minutes
+2026-06-19 11:22:47,955 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:47,957 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00.zip
+2026-06-19 11:22:47,957 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00
+2026-06-19 11:22:47,957 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00
+2026-06-19 11:22:48,611 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:48,611 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:48,651 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:48,658 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:48,669 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:48,673 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00 into datacube
+2026-06-19 11:22:48,673 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:48,673 - INFO - _datasets.py:191 - Indexing 816587aa-6515-4ebb-b60d-5e9c8c7b56f2
+2026-06-19 11:22:48,679 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:48,679 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E57N22_03035_V01_R00 | In 0.4 minutes
+2026-06-19 11:22:48,679 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:48,681 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00.zip
+2026-06-19 11:22:48,681 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00
+2026-06-19 11:22:48,681 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00
+2026-06-19 11:22:48,725 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:48,725 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:48,765 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:48,773 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:48,786 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:48,789 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00 into datacube
+2026-06-19 11:22:48,789 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:48,789 - INFO - _datasets.py:191 - Indexing 63e79435-f02e-4089-a3c6-02211fc26bda
+2026-06-19 11:22:48,794 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:48,794 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N14_03035_V01_R00 | In 0.4 minutes
+2026-06-19 11:22:48,794 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:48,798 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00.zip
+2026-06-19 11:22:48,798 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00
+2026-06-19 11:22:48,798 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00
+2026-06-19 11:22:48,856 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:48,856 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:48,893 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:48,901 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:48,911 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:48,915 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00 into datacube
+2026-06-19 11:22:48,915 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:48,916 - INFO - _datasets.py:191 - Indexing c81a6fb4-a326-44e6-ab41-b7fd23607719
+2026-06-19 11:22:48,919 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:48,919 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N15_03035_V01_R00 | In 0.41 minutes
+2026-06-19 11:22:48,919 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:48,922 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00.zip
+2026-06-19 11:22:48,922 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00
+2026-06-19 11:22:48,922 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00
+2026-06-19 11:22:48,991 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:48,991 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:49,030 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:49,039 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:49,051 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:49,055 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00 into datacube
+2026-06-19 11:22:49,055 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:49,056 - INFO - _datasets.py:191 - Indexing bae0ff57-e210-4233-8a0c-ba828c5cdfd5
+2026-06-19 11:22:49,061 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:49,061 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N16_03035_V01_R00 | In 0.41 minutes
+2026-06-19 11:22:49,061 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:49,064 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00.zip
+2026-06-19 11:22:49,065 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00
+2026-06-19 11:22:49,065 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00
+2026-06-19 11:22:49,385 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:49,385 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:49,425 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:49,434 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:49,447 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:49,450 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00 into datacube
+2026-06-19 11:22:49,450 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:49,450 - INFO - _datasets.py:191 - Indexing 8fe7337c-a8fd-47aa-8cab-7318dc49e88a
+2026-06-19 11:22:49,455 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:49,455 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N17_03035_V01_R00 | In 0.41 minutes
+2026-06-19 11:22:49,455 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:49,458 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00.zip
+2026-06-19 11:22:49,458 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00
+2026-06-19 11:22:49,458 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00
+2026-06-19 11:22:50,051 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:50,051 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:50,091 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:50,098 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:50,112 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:50,114 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00 into datacube
+2026-06-19 11:22:50,114 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:50,115 - INFO - _datasets.py:191 - Indexing 4ff725b9-588f-4de1-9471-24aed4280502
+2026-06-19 11:22:50,119 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:50,119 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N18_03035_V01_R00 | In 0.43 minutes
+2026-06-19 11:22:50,119 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:50,123 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00.zip
+2026-06-19 11:22:50,123 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00
+2026-06-19 11:22:50,123 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00
+2026-06-19 11:22:50,650 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:50,650 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:50,693 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:50,701 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:50,712 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:50,716 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00 into datacube
+2026-06-19 11:22:50,716 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:50,716 - INFO - _datasets.py:191 - Indexing 908ae2d4-985f-4019-8641-da1f53f18673
+2026-06-19 11:22:50,720 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:50,720 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N19_03035_V01_R00 | In 0.44 minutes
+2026-06-19 11:22:50,720 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:50,723 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00.zip
+2026-06-19 11:22:50,723 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00
+2026-06-19 11:22:50,723 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00
+2026-06-19 11:22:51,172 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:51,172 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:51,208 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:51,218 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:51,230 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:51,234 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00 into datacube
+2026-06-19 11:22:51,234 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:51,234 - INFO - _datasets.py:191 - Indexing b907a24e-047e-4759-b61a-0e391dedbd5c
+2026-06-19 11:22:51,239 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:51,239 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N20_03035_V01_R00 | In 0.44 minutes
+2026-06-19 11:22:51,240 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:51,243 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00.zip
+2026-06-19 11:22:51,243 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00
+2026-06-19 11:22:51,243 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00
+2026-06-19 11:22:51,383 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:51,383 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:51,419 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:51,427 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:51,440 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:51,443 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00 into datacube
+2026-06-19 11:22:51,443 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:51,443 - INFO - _datasets.py:191 - Indexing 61ca0804-c711-4c6c-b272-0eb08d1e55d4
+2026-06-19 11:22:51,448 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:51,448 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N21_03035_V01_R00 | In 0.45 minutes
+2026-06-19 11:22:51,449 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:51,452 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00.zip
+2026-06-19 11:22:51,452 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00
+2026-06-19 11:22:51,452 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00
+2026-06-19 11:22:51,698 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:51,698 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:51,735 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:51,746 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:51,759 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:51,765 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00 into datacube
+2026-06-19 11:22:51,765 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:51,765 - INFO - _datasets.py:191 - Indexing 63ca37af-810a-4817-a51c-578c7070acbf
+2026-06-19 11:22:51,770 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:51,770 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E58N22_03035_V01_R00 | In 0.45 minutes
+2026-06-19 11:22:51,771 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:51,774 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00.zip
+2026-06-19 11:22:51,775 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00
+2026-06-19 11:22:51,775 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00
+2026-06-19 11:22:51,914 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:51,914 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:51,951 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:51,960 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:51,973 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:51,976 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00 into datacube
+2026-06-19 11:22:51,976 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:51,976 - INFO - _datasets.py:191 - Indexing b2741963-3121-4626-b972-9f71a0986428
+2026-06-19 11:22:51,980 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:51,980 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N16_03035_V01_R00 | In 0.46 minutes
+2026-06-19 11:22:51,980 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:51,984 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00.zip
+2026-06-19 11:22:51,985 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00
+2026-06-19 11:22:51,985 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00
+2026-06-19 11:22:52,673 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:52,674 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:52,720 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:52,727 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:52,741 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:52,745 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00 into datacube
+2026-06-19 11:22:52,745 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:52,745 - INFO - _datasets.py:191 - Indexing 5edf34e3-25e6-4ffb-bf26-72d03ae4198d
+2026-06-19 11:22:52,751 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:52,751 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N17_03035_V01_R00 | In 0.47 minutes
+2026-06-19 11:22:52,751 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:52,755 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00.zip
+2026-06-19 11:22:52,755 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00
+2026-06-19 11:22:52,755 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00
+2026-06-19 11:22:53,318 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:53,318 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:53,354 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:53,362 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:53,375 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:53,378 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00 into datacube
+2026-06-19 11:22:53,378 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:53,378 - INFO - _datasets.py:191 - Indexing 6018f3f7-4c8c-4982-bf8b-58185add0353
+2026-06-19 11:22:53,382 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:53,382 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N18_03035_V01_R00 | In 0.48 minutes
+2026-06-19 11:22:53,382 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:53,386 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00.zip
+2026-06-19 11:22:53,386 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00
+2026-06-19 11:22:53,386 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00
+2026-06-19 11:22:53,781 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:53,781 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:53,820 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:53,828 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:53,840 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:53,843 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00 into datacube
+2026-06-19 11:22:53,843 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:53,844 - INFO - _datasets.py:191 - Indexing 12ab28da-eeef-4dad-b611-c7ac45fa29a0
+2026-06-19 11:22:53,848 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:53,848 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N19_03035_V01_R00 | In 0.49 minutes
+2026-06-19 11:22:53,848 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:53,851 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00.zip
+2026-06-19 11:22:53,851 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00
+2026-06-19 11:22:53,851 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00
+2026-06-19 11:22:54,523 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:54,523 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:54,559 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:54,568 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:54,582 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:54,586 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00 into datacube
+2026-06-19 11:22:54,586 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:54,586 - INFO - _datasets.py:191 - Indexing 0b9a231b-5e96-48ad-9c8e-f223618e072e
+2026-06-19 11:22:54,591 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:54,591 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N20_03035_V01_R00 | In 0.5 minutes
+2026-06-19 11:22:54,591 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:54,595 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00.zip
+2026-06-19 11:22:54,595 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00
+2026-06-19 11:22:54,595 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00
+2026-06-19 11:22:55,423 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:55,424 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:55,460 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:55,468 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:55,482 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:55,485 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00 into datacube
+2026-06-19 11:22:55,485 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:55,486 - INFO - _datasets.py:191 - Indexing d2122769-e8a1-4f9a-9e5c-52ab6edc6cd1
+2026-06-19 11:22:55,490 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:55,490 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N21_03035_V01_R00 | In 0.51 minutes
+2026-06-19 11:22:55,490 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:55,494 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00.zip
+2026-06-19 11:22:55,494 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00
+2026-06-19 11:22:55,494 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00
+2026-06-19 11:22:55,705 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:55,705 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:55,744 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:55,815 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:55,827 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:55,831 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00 into datacube
+2026-06-19 11:22:55,831 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:55,831 - INFO - _datasets.py:191 - Indexing 8ba0649d-c074-463c-b5e0-5fc4b8c0320a
+2026-06-19 11:22:55,837 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:55,837 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E59N22_03035_V01_R00 | In 0.52 minutes
+2026-06-19 11:22:55,837 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:55,840 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00.zip
+2026-06-19 11:22:55,840 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00
+2026-06-19 11:22:55,840 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00
+2026-06-19 11:22:55,960 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:55,960 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:55,998 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:56,009 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:56,021 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:56,025 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00 into datacube
+2026-06-19 11:22:56,025 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:56,026 - INFO - _datasets.py:191 - Indexing ec37b7f4-757d-442b-8469-8ba305da22fc
+2026-06-19 11:22:56,040 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:56,040 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E60N16_03035_V01_R00 | In 0.52 minutes
+2026-06-19 11:22:56,040 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:56,043 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00.zip
+2026-06-19 11:22:56,043 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00
+2026-06-19 11:22:56,043 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00
+2026-06-19 11:22:56,579 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:56,579 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:56,617 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:56,625 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:56,639 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:56,644 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00 into datacube
+2026-06-19 11:22:56,645 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:56,645 - INFO - _datasets.py:191 - Indexing 4b3eea89-b853-49e4-880b-2d5db5e03ed8
+2026-06-19 11:22:56,655 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:56,655 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E60N17_03035_V01_R00 | In 0.53 minutes
+2026-06-19 11:22:56,655 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:56,658 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00.zip
+2026-06-19 11:22:56,658 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00
+2026-06-19 11:22:56,658 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00
+2026-06-19 11:22:57,029 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:57,029 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:57,069 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:57,077 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:57,090 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:57,094 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00 into datacube
+2026-06-19 11:22:57,094 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:57,094 - INFO - _datasets.py:191 - Indexing 2c202ec0-646a-4f88-b9d6-fdb0372e3941
+2026-06-19 11:22:57,099 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:57,099 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E60N18_03035_V01_R00 | In 0.54 minutes
+2026-06-19 11:22:57,099 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:57,101 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00.zip
+2026-06-19 11:22:57,101 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00
+2026-06-19 11:22:57,101 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00
+2026-06-19 11:22:57,411 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:57,411 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:57,451 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:57,459 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:57,471 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:57,475 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00 into datacube
+2026-06-19 11:22:57,475 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:57,475 - INFO - _datasets.py:191 - Indexing 312d7d0f-7c73-4718-b2ca-4f1b07d29c4d
+2026-06-19 11:22:57,479 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:57,479 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E60N19_03035_V01_R00 | In 0.55 minutes
+2026-06-19 11:22:57,479 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:57,482 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00.zip
+2026-06-19 11:22:57,482 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00
+2026-06-19 11:22:57,482 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00
+2026-06-19 11:22:57,878 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:57,878 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:57,917 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:57,925 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:57,939 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:57,942 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00 into datacube
+2026-06-19 11:22:57,942 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:57,943 - INFO - _datasets.py:191 - Indexing d87fd70a-212c-4bf0-8f65-660546c00782
+2026-06-19 11:22:57,947 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:57,947 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E60N20_03035_V01_R00 | In 0.56 minutes
+2026-06-19 11:22:57,947 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:57,950 - INFO - run_tcd_ingestion.py:88 - 
+→ Unzipping: CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00.zip
+2026-06-19 11:22:57,950 - INFO - run_tcd_ingestion.py:89 -   Dataset  : CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00
+2026-06-19 11:22:57,950 - INFO - run_tcd_ingestion.py:90 -   Target   : //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00
+2026-06-19 11:22:58,000 - INFO - run_tcd_ingestion.py:100 -   ✓ Found 1 tif(s)
+2026-06-19 11:22:58,000 - INFO - run_tcd_ingestion.py:102 - Edit metadata for indexing
+2026-06-19 11:22:58,037 - INFO - run_tcd_ingestion.py:111 - Writing metadata files
+2026-06-19 11:22:58,044 - INFO - run_tcd_ingestion.py:127 - Write metadata YAML document to disk
+2026-06-19 11:22:58,059 - INFO - run_tcd_ingestion.py:132 - Create datacube.model.Dataset from eo3 metadata
+2026-06-19 11:22:58,062 - INFO - run_tcd_ingestion.py:145 - Index TCD CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00 into datacube
+2026-06-19 11:22:58,062 - INFO - run_tcd_ingestion.py:146 - file://///nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/tcd2023/CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00/CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00.odc-metadata.yaml
+2026-06-19 11:22:58,062 - INFO - _datasets.py:191 - Indexing b1cc56dc-1cb4-4e67-956a-b7a25aef071a
+2026-06-19 11:22:58,066 - INFO - run_tcd_ingestion.py:149 - 
+2026-06-19 11:22:58,066 - INFO - run_tcd_ingestion.py:150 - ✔✔✔ COMPLETED: CLMS_HRLVLCC_TCD_S2023_R10m_E61N16_03035_V01_R00 | In 0.56 minutes
+2026-06-19 11:22:58,066 - INFO - run_tcd_ingestion.py:151 - 
+2026-06-19 11:22:58,066 - INFO - run_tcd_ingestion.py:158 - Triggering OWS update
+2026-06-19 11:23:03,652 - ERROR - run_tcd_ingestion.py:182 - datacube-ows-update failed (rc=1)

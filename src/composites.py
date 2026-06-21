@@ -344,8 +344,12 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
         ds_timeseries = ds_timeseries[['B02', 'B03', 'B04', 'B05', 'B07', 'B8A']]
         
         logging.info('Clip value range')
-        ds_timeseries = ds_timeseries.where(ds_timeseries > 0, np.nan)
-        ds_timeseries = ds_timeseries.where(ds_timeseries<=12000)
+        # Cast to float32 BEFORE masking: `.where(..., np.nan)` would otherwise promote
+        # the uint16 bands to float64 (NaN is a float64 scalar), doubling the whole cube
+        # to ~15 GB in the driver. float32 NaN keeps the dtype and halves it to ~7 GB.
+        ds_timeseries = ds_timeseries.astype('float32')
+        ds_timeseries = ds_timeseries.where(ds_timeseries > 0)   # 0 -> NaN (stays float32)
+        ds_timeseries = ds_timeseries.where(ds_timeseries <= 12000)
         
                         
         logging.info(f'                          ')
@@ -367,7 +371,13 @@ def generate_composite(year_month: str, tile_id: str, tile_geom: dict):
                 ds_timeseries[si] = ds_timeseries[si].where((ds_timeseries[si]>=-1)&(ds_timeseries[si]<=4))
         
         logging.info('Reducing to median value temporal composite')
-        ds_timeseries = ds_timeseries.sortby('time')
+        ds_timeseries = ds_timeseries.sortby('time')   # lazy on Dask; reorders time only
+        # median() is NOT a streaming reduction: Dask must hold the whole reduced axis in
+        # one chunk. Tiling space to 512x512 keeps that per-tile block tiny -- each median
+        # task is only (T, 512, 512) float32 (~9 MB) -- so the reduction fans out across
+        # the workers instead of allocating one (T, 4800, 4800) array. `time: -1` puts the
+        # full time axis in each chunk so no cross-tile combine is needed.
+        ds_timeseries = ds_timeseries.chunk({'time': -1, 'y': 512, 'x': 512})
         composite = ds_timeseries.median(dim='time').astype('float32').compute()
         
         # keep time metadata

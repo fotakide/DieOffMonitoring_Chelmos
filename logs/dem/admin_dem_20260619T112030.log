@@ -1,0 +1,28 @@
+2026-06-19 11:20:30,033 - INFO - run_dem_ingestion.py:61 - [>] Ingesting DEM covering total bounds of 1 tiles
+2026-06-19 11:20:30,034 - INFO - dem_ingestion.py:63 - #######################################################################
+2026-06-19 11:20:30,034 - INFO - dem_ingestion.py:65 - Processing started
+2026-06-19 11:20:30,034 - INFO - dem_ingestion.py:67 - Initializing Dask cluster
+2026-06-19 11:20:35,997 - INFO - dem_ingestion.py:78 - Dask dashboard is available at: http://127.0.0.1:8787/status
+2026-06-19 11:20:35,997 - INFO - dem_ingestion.py:81 - Extracting BoungBox and buffering it by 0.01 degrees
+2026-06-19 11:20:35,999 - INFO - dem_ingestion.py:90 - Constructing the GeoBox
+2026-06-19 11:20:36,028 - INFO - dem_ingestion.py:96 - Connecting to MPC
+2026-06-19 11:20:36,303 - INFO - dem_ingestion.py:102 - Searching for COP-DEM-GLO-30meter in MPC
+2026-06-19 11:20:36,714 - INFO - dem_ingestion.py:108 - Loading with odc.stac ...
+2026-06-19 11:20:41,847 - INFO - dem_ingestion.py:116 - Loading with odc.stac ... Completed
+2026-06-19 11:20:41,847 - INFO - dem_ingestion.py:118 - Renaming elevation variable
+2026-06-19 11:20:41,847 - INFO - dem_ingestion.py:121 - Computing the aspect ...
+2026-06-19 11:20:43,486 - INFO - dem_ingestion.py:124 - Computing the aspect ... Completed
+2026-06-19 11:20:43,486 - INFO - dem_ingestion.py:126 - Configure metadata of each variable
+2026-06-19 11:20:43,558 - INFO - dem_ingestion.py:134 - 
+2026-06-19 11:20:43,559 - INFO - dem_ingestion.py:135 - ✔✔✔ COMPLETED loading COP-DEM-GLO-30 | In 0.23 minutes
+2026-06-19 11:20:43,559 - INFO - dem_ingestion.py:136 - 
+2026-06-19 11:20:43,560 - INFO - dem_ingestion.py:147 - Closing Dask client
+2026-06-19 11:20:43,563 - INFO - dem_ingestion.py:151 - Closing Dask cluster
+2026-06-19 11:20:43,563 - INFO - dem_ingestion.py:152 - #######################################################################
+2026-06-19 11:20:44,383 - INFO - run_dem_ingestion.py:64 - DEM loaded successfully
+2026-06-19 11:20:44,383 - INFO - run_dem_ingestion.py:70 - Start the iteration of all tiles intersecting
+2026-06-19 11:20:44,384 - INFO - run_dem_ingestion.py:76 - [>] Launching: x09_y10 [1/1]
+2026-06-19 11:21:03,130 - INFO - _datasets.py:191 - Indexing ac93b2e4-ca30-4ab9-9b29-83287fb3f93c
+2026-06-19 11:21:03,140 - INFO - run_dem_ingestion.py:86 - ✔ Processed x09_y10 | [1 / 1] (0.0%)
+2026-06-19 11:21:03,140 - INFO - run_dem_ingestion.py:97 - Triggering OWS update
+2026-06-19 11:21:09,758 - ERROR - run_dem_ingestion.py:121 - datacube-ows-update failed (rc=1)

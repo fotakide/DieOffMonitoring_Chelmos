@@ -99,7 +99,7 @@ def odc_stac_load_Items(unsigned_items, aoi_bbox, bands, epsg, resolution):
         signed_items,
         bbox=aoi_bbox,
         bands=bands,
-        chunks=dict(y=512, x=1024),
+        chunks=dict(y=512, x=512),
         crs=f'EPSG:{epsg}',  # {epsgs[0]}
         resolution=resolution,
         groupby='time', # if 'time' loads all items, retaining duplicates
@@ -107,7 +107,9 @@ def odc_stac_load_Items(unsigned_items, aoi_bbox, bands, epsg, resolution):
         # resampling={
         #     "*": RESAMPLING_ALGO,
         # },
-    ).compute()
+    ).persist()  # download once onto the cluster but keep it chunked/Dask-backed,
+                 # so every downstream reduction streams per (512x512) tile across the
+                 # workers instead of materialising the whole cube in the driver.
     
 
 def process_epsg(filtered_items, aoi_bbox, EPSG):
@@ -335,9 +337,14 @@ def save_dataset_preview(ds, var_name, save_path, dpi=300, col_wrap=4, **plot_kw
     da = ds[var_name]
     da_valid = da.where(da != 0)                     # mask nodata=0 so it doesn’t skew scaling
 
-    # pick sensible bounds from quantiles across all times (lazy-safe with dask)
-    vmin = float(da_valid.quantile(q[0]))
-    vmax = float(da_valid.quantile(q[1]))
+    # Pick colour bounds from a COARSE SPATIAL SUBSAMPLE. A full da_valid.quantile()
+    # over (time,y,x) makes Dask collapse the whole array into a single chunk on one
+    # worker -> the worker exceeds its memory cap and the nanny restarts it in a loop.
+    # Every 10th pixel (~480x480 per time) is plenty to estimate display percentiles and
+    # pulls only a few MB to the driver.
+    sample = da_valid.isel(y=slice(None, None, 10), x=slice(None, None, 10)).values
+    vmin = float(np.nanquantile(sample, q[0]))
+    vmax = float(np.nanquantile(sample, q[1]))
 
     fg = da_valid.plot(col='time', col_wrap=col_wrap, vmin=vmin, vmax=vmax)
     

@@ -1,0 +1,171 @@
+2026-06-19 23:12:25,308 - INFO - composites.py:102 - #######################################################################
+2026-06-19 23:12:25,308 - INFO - composites.py:104 - Processing started
+2026-06-19 23:12:25,308 - INFO - composites.py:105 -         Tile: x09_y10
+2026-06-19 23:12:25,308 - INFO - composites.py:106 -         Time: 2023-12
+2026-06-19 23:12:25,308 - INFO - composites.py:109 -                           
+2026-06-19 23:12:25,308 - INFO - composites.py:110 - Establishing connection to datacube
+2026-06-19 23:12:25,860 - INFO - composites.py:113 -                           
+2026-06-19 23:12:25,861 - INFO - composites.py:114 - Sanity test: Check if dataset already exists in the datacube
+2026-06-19 23:12:25,883 - INFO - composites.py:133 - The composite requested was not found and it will be computed
+2026-06-19 23:12:25,883 - INFO - composites.py:136 -                                  
+2026-06-19 23:12:25,883 - INFO - composites.py:137 - Initializing Dask cluster for parallelization
+2026-06-19 23:12:31,035 - INFO - composites.py:161 - Dask dashboard is available at: http://127.0.0.1:8787/status
+2026-06-19 23:12:31,035 - INFO - composites.py:164 - Create directories and naming conversions
+2026-06-19 23:12:31,043 - INFO - composites.py:177 - Dataset location: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2023/12/01
+2026-06-19 23:12:31,043 - INFO - composites.py:180 -                           
+2026-06-19 23:12:31,043 - INFO - composites.py:181 - Retrieve tile geometry
+2026-06-19 23:12:31,072 - INFO - composites.py:192 - Create the Bounding Box (φ,λ)
+2026-06-19 23:12:31,072 - INFO - composites.py:198 - Create the Bounding Box (x,y)
+2026-06-19 23:12:31,072 - INFO - composites.py:211 -                           
+2026-06-19 23:12:31,072 - INFO - composites.py:212 - Connect to Planetary Computer STAC Catalog
+2026-06-19 23:12:31,701 - INFO - composites.py:220 - Search the STAC Catalog
+2026-06-19 23:12:31,840 - INFO - composites.py:232 -         Query parameters:
+2026-06-19 23:12:31,840 - INFO - composites.py:233 -             url:          https://planetarycomputer.microsoft.com/api/stac/v1/search
+2026-06-19 23:12:31,840 - INFO - composites.py:234 -             client:       microsoft-pc
+2026-06-19 23:12:31,840 - INFO - composites.py:235 -             collection:   sentinel-2-l2a
+2026-06-19 23:12:31,840 - INFO - composites.py:236 -             bbox:         (21.934886085480986, 37.792474572166405, 22.60144615074973, 38.34135632905737)
+2026-06-19 23:12:31,840 - INFO - composites.py:237 -             time range:   2023-12-01T00:00:00Z/2023-12-31T23:59:59Z
+2026-06-19 23:12:31,840 - INFO - composites.py:238 -             cloud cover:  0% - 70%
+2026-06-19 23:12:31,840 - INFO - composites.py:239 -             nodata cover: 0% - 33%
+2026-06-19 23:12:31,840 - INFO - composites.py:241 -                           
+2026-06-19 23:12:31,840 - INFO - composites.py:242 - Searching...
+2026-06-19 23:12:32,674 - INFO - composites.py:245 - Query found 23 items
+2026-06-19 23:12:32,674 - INFO - composites.py:247 - Searching for GRI REFINED scenes:
+2026-06-19 23:12:37,548 - INFO - sentinel2.py:78 - 1/23 - S2B_MSIL2A_20231229T092319_R093_T34SFH_20231229T121523 -> REFINED
+2026-06-19 23:12:43,511 - INFO - sentinel2.py:78 - 2/23 - S2B_MSIL2A_20231229T092319_R093_T34SFG_20231229T120918 -> REFINED
+2026-06-19 23:12:49,940 - INFO - sentinel2.py:78 - 3/23 - S2B_MSIL2A_20231229T092319_R093_T34SEH_20231229T121528 -> REFINED
+2026-06-19 23:12:55,664 - INFO - sentinel2.py:78 - 4/23 - S2B_MSIL2A_20231229T092319_R093_T34SEG_20231229T121524 -> REFINED
+2026-06-19 23:13:00,192 - INFO - sentinel2.py:78 - 5/23 - S2B_MSIL2A_20231226T091309_R050_T34SFG_20231226T120903 -> REFINED
+2026-06-19 23:13:06,009 - INFO - sentinel2.py:78 - 6/23 - S2A_MSIL2A_20231224T092411_R093_T34SFH_20231224T143057 -> REFINED
+2026-06-19 23:13:11,994 - INFO - sentinel2.py:78 - 7/23 - S2A_MSIL2A_20231224T092411_R093_T34SFG_20231224T142912 -> REFINED
+2026-06-19 23:13:17,770 - INFO - sentinel2.py:78 - 8/23 - S2A_MSIL2A_20231224T092411_R093_T34SEH_20231224T131900 -> REFINED
+2026-06-19 23:13:23,936 - INFO - sentinel2.py:78 - 9/23 - S2A_MSIL2A_20231224T092411_R093_T34SEG_20231224T142916 -> REFINED
+2026-06-19 23:13:29,305 - INFO - sentinel2.py:78 - 10/23 - S2B_MSIL2A_20231219T092319_R093_T34SFH_20231220T125649 -> REFINED
+2026-06-19 23:13:35,094 - INFO - sentinel2.py:78 - 11/23 - S2B_MSIL2A_20231219T092319_R093_T34SFG_20231220T125130 -> REFINED
+2026-06-19 23:13:41,164 - INFO - sentinel2.py:78 - 12/23 - S2B_MSIL2A_20231219T092319_R093_T34SEH_20231220T125445 -> REFINED
+2026-06-19 23:13:47,461 - INFO - sentinel2.py:78 - 13/23 - S2B_MSIL2A_20231219T092319_R093_T34SEG_20231220T124739 -> REFINED
+2026-06-19 23:13:53,645 - INFO - sentinel2.py:78 - 14/23 - S2A_MSIL2A_20231214T092401_R093_T34SFH_20231219T220950 -> REFINED
+2026-06-19 23:14:00,529 - INFO - sentinel2.py:78 - 15/23 - S2A_MSIL2A_20231214T092401_R093_T34SFG_20231219T220835 -> REFINED
+2026-06-19 23:14:06,158 - INFO - sentinel2.py:78 - 16/23 - S2A_MSIL2A_20231211T091351_R050_T34SFG_20231211T142544 -> REFINED
+2026-06-19 23:14:11,354 - INFO - sentinel2.py:78 - 17/23 - S2B_MSIL2A_20231209T092259_R093_T34SFH_20241113T230105 -> REFINED
+2026-06-19 23:14:17,377 - INFO - sentinel2.py:78 - 18/23 - S2B_MSIL2A_20231209T092259_R093_T34SFH_20231209T121656 -> REFINED
+2026-06-19 23:14:23,333 - INFO - sentinel2.py:78 - 19/23 - S2B_MSIL2A_20231206T091249_R050_T34SFG_20241029T134413 -> REFINED
+2026-06-19 23:14:28,311 - INFO - sentinel2.py:78 - 20/23 - S2B_MSIL2A_20231206T091249_R050_T34SFG_20231206T121345 -> REFINED
+2026-06-19 23:14:34,802 - INFO - sentinel2.py:78 - 21/23 - S2A_MSIL2A_20231204T092341_R093_T34SEH_20241113T121906 -> REFINED
+2026-06-19 23:14:39,996 - INFO - sentinel2.py:78 - 22/23 - S2A_MSIL2A_20231204T092341_R093_T34SEH_20231204T131424 -> REFINED
+2026-06-19 23:14:45,482 - INFO - sentinel2.py:78 - 23/23 - S2A_MSIL2A_20231201T091331_R050_T34SFG_20231201T134731 -> REFINED
+2026-06-19 23:14:45,519 - INFO - composites.py:250 -                                  
+2026-06-19 23:14:45,519 - INFO - composites.py:251 - 23/23 were refined by GRI.
+2026-06-19 23:14:45,520 - INFO - composites.py:263 - Looking for up to 4 cleanest images within spatiotemporal range of each MGRS tile
+2026-06-19 23:14:45,520 - INFO - composites.py:275 - Filtered cleanest scenes: Kept 15 out of 23 items. 
+2026-06-19 23:14:45,521 - INFO - composites.py:276 -         Included MGRS Tiles: ['34SEG' '34SEH' '34SFG' '34SFH']
+2026-06-19 23:14:45,521 - INFO - composites.py:277 -         Included EPSG codes: [32634]
+2026-06-19 23:14:45,521 - INFO - composites.py:279 - Selected scenes:
+2026-06-19 23:14:45,521 - INFO - composites.py:281 -         S2B_MSIL2A_20231219T092319_R093_T34SEG_20231220T124739
+2026-06-19 23:14:45,521 - INFO - composites.py:281 -         S2A_MSIL2A_20231224T092411_R093_T34SEG_20231224T142916
+2026-06-19 23:14:45,521 - INFO - composites.py:281 -         S2B_MSIL2A_20231229T092319_R093_T34SEG_20231229T121524
+2026-06-19 23:14:45,521 - INFO - composites.py:281 -         S2B_MSIL2A_20231219T092319_R093_T34SEH_20231220T125445
+2026-06-19 23:14:45,543 - INFO - composites.py:281 -         S2A_MSIL2A_20231204T092341_R093_T34SEH_20241113T121906
+2026-06-19 23:14:45,543 - INFO - composites.py:281 -         S2A_MSIL2A_20231204T092341_R093_T34SEH_20231204T131424
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2A_MSIL2A_20231224T092411_R093_T34SEH_20231224T131900
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2B_MSIL2A_20231219T092319_R093_T34SFG_20231220T125130
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2B_MSIL2A_20231229T092319_R093_T34SFG_20231229T120918
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2A_MSIL2A_20231201T091331_R050_T34SFG_20231201T134731
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2B_MSIL2A_20231226T091309_R050_T34SFG_20231226T120903
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2B_MSIL2A_20231219T092319_R093_T34SFH_20231220T125649
+2026-06-19 23:14:45,544 - INFO - composites.py:281 -         S2B_MSIL2A_20231229T092319_R093_T34SFH_20231229T121523
+2026-06-19 23:14:45,555 - INFO - composites.py:281 -         S2A_MSIL2A_20231214T092401_R093_T34SFH_20231219T220950
+2026-06-19 23:14:45,570 - INFO - composites.py:281 -         S2B_MSIL2A_20231209T092259_R093_T34SFH_20241113T230105
+2026-06-19 23:14:45,970 - INFO - sentinel2.py:154 - Matplotlib backend: Agg
+2026-06-19 23:14:46,228 - INFO - sentinel2.py:224 - Write input scenes footprint overlay: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/composites/x09/y10/2023/12/01/S2L2A_medcomp_x09y10_202312_InDataFootprint.jpeg
+2026-06-19 23:14:46,444 - INFO - composites.py:295 -                                  
+2026-06-19 23:14:46,444 - INFO - composites.py:296 - Downstream STAC items from Planetary Computer
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:115 -                                  
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:116 - Loading bands of diferent resolutions in EPSG:32634
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:120 -     Filtering items with native UTM EPSG:32634
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:122 -     15 Items in EPSG:32634
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:129 -                        
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:130 -     Loading parameters:
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:131 -         Bands: ['B02', 'B03', 'B04']
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:132 -         Spatial resolution: 10
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:134 -         Get Assets from STAC Items
+2026-06-19 23:14:46,444 - INFO - timeseries_processing.py:47 -         Initialize the STAC client
+2026-06-19 23:28:31,419 - ERROR - composites.py:482 -              ✖✖✖ FAILED loading for : Tile x09_y10 | Time: 2023-12 | with Exception: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 504 error responses'))
+2026-06-19 23:28:31,419 - INFO - composites.py:487 - Closing Dask client
+2026-06-19 23:28:31,421 - INFO - composites.py:491 - Closing Dask cluster
+2026-06-19 23:28:31,421 - INFO - composites.py:492 - #######################################################################
+2026-06-19 23:28:32,100 - ERROR - composites.py:521 - Fatal error in composites.py
+urllib3.exceptions.ResponseError: too many 504 error responses
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\urllib3\connectionpool.py", line 942, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\urllib3\connectionpool.py", line 942, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\urllib3\connectionpool.py", line 942, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\urllib3\connectionpool.py", line 932, in urlopen
+    retries = retries.increment(method, url, response=response, _pool=self)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 504 error responses'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\stac_api_io.py", line 214, in request
+    resp = self.session.send(prepped, timeout=self.timeout, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\requests\adapters.py", line 691, in send
+    raise RetryError(e, request=request)
+requests.exceptions.RetryError: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 504 error responses'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\fotakidis\AUTH_PROJECTS\DieOffMonitoring_Chelmos\src\composites.py", line 517, in <module>
+    generate_composite(year_month=year_month, tile_id=tile_id, tile_geom=tile_geom)
+  File "C:\Users\fotakidis\AUTH_PROJECTS\DieOffMonitoring_Chelmos\src\composites.py", line 302, in generate_composite
+    processed_epsgs.append(process_epsg(filtered_items, aoi_bbox, EPSG))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\AUTH_PROJECTS\DieOffMonitoring_Chelmos\src\utils\timeseries_processing.py", line 135, in process_epsg
+    assets_to_load = refetch_S2L2A_items_from_catalog(epsg_filtered_items)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\AUTH_PROJECTS\DieOffMonitoring_Chelmos\src\utils\timeseries_processing.py", line 81, in refetch_S2L2A_items_from_catalog
+    return search.item_collection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\item_search.py", line 811, in item_collection
+    feature_collection = self.item_collection_as_dict.__wrapped__(self)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\item_search.py", line 832, in item_collection_as_dict
+    for page in self.pages_as_dicts():
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\item_search.py", line 782, in pages_as_dicts
+    for page in self._stac_io.get_pages(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\stac_api_io.py", line 304, in get_pages
+    page = self.read_json(url, method=method, parameters=parameters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac\stac_io.py", line 206, in read_json
+    txt = self.read_text(source, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\stac_api_io.py", line 167, in read_text
+    return self.request(href, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fotakidis\anaconda3\envs\drought\Lib\site-packages\pystac_client\stac_api_io.py", line 217, in request
+    raise APIError(str(err))
+pystac_client.exceptions.APIError: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 504 error responses'))

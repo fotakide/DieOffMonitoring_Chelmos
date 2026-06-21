@@ -1,0 +1,156 @@
+2026-06-19 11:58:36,482 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202001_x09_y10.geojson [1/77]
+2026-06-19 12:12:10,373 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202001_x09_y10.geojson | [1 / 77] (1.3%)
+2026-06-19 12:12:10,373 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202002_x09_y10.geojson [2/77]
+2026-06-19 12:25:22,167 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202002_x09_y10.geojson | [2 / 77] (2.6%)
+2026-06-19 12:25:22,167 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202003_x09_y10.geojson [3/77]
+2026-06-19 12:38:31,386 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202003_x09_y10.geojson | [3 / 77] (3.9%)
+2026-06-19 12:38:31,386 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202004_x09_y10.geojson [4/77]
+2026-06-19 12:51:49,573 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202004_x09_y10.geojson | [4 / 77] (5.19%)
+2026-06-19 12:51:49,573 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202005_x09_y10.geojson [5/77]
+2026-06-19 13:06:21,765 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202005_x09_y10.geojson | [5 / 77] (6.49%)
+2026-06-19 13:06:21,766 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202006_x09_y10.geojson [6/77]
+2026-06-19 13:21:07,778 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202006_x09_y10.geojson | [6 / 77] (7.79%)
+2026-06-19 13:21:07,779 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202007_x09_y10.geojson [7/77]
+2026-06-19 13:35:30,616 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202007_x09_y10.geojson | [7 / 77] (9.09%)
+2026-06-19 13:35:30,616 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202008_x09_y10.geojson [8/77]
+2026-06-19 13:51:46,381 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202008_x09_y10.geojson | [8 / 77] (10.39%)
+2026-06-19 13:51:46,381 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202009_x09_y10.geojson [9/77]
+2026-06-19 14:07:39,613 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202009_x09_y10.geojson | [9 / 77] (11.69%)
+2026-06-19 14:07:39,614 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202010_x09_y10.geojson [10/77]
+2026-06-19 14:22:38,763 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202010_x09_y10.geojson | [10 / 77] (12.99%)
+2026-06-19 14:22:38,764 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202011_x09_y10.geojson [11/77]
+2026-06-19 14:36:31,104 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202011_x09_y10.geojson | [11 / 77] (14.29%)
+2026-06-19 14:36:31,104 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202012_x09_y10.geojson [12/77]
+2026-06-19 14:48:55,489 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202012_x09_y10.geojson | [12 / 77] (15.58%)
+2026-06-19 14:48:55,489 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202101_x09_y10.geojson [13/77]
+2026-06-19 15:01:00,330 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202101_x09_y10.geojson | [13 / 77] (16.88%)
+2026-06-19 15:01:00,330 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202102_x09_y10.geojson [14/77]
+2026-06-19 15:15:50,368 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202102_x09_y10.geojson | [14 / 77] (18.18%)
+2026-06-19 15:15:50,368 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202103_x09_y10.geojson [15/77]
+2026-06-19 15:29:51,608 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202103_x09_y10.geojson | [15 / 77] (19.48%)
+2026-06-19 15:29:51,608 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202104_x09_y10.geojson [16/77]
+2026-06-19 15:41:45,478 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202104_x09_y10.geojson | [16 / 77] (20.78%)
+2026-06-19 15:41:45,479 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202105_x09_y10.geojson [17/77]
+2026-06-19 15:56:31,919 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202105_x09_y10.geojson | [17 / 77] (22.08%)
+2026-06-19 15:56:31,919 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202106_x09_y10.geojson [18/77]
+2026-06-19 16:10:49,137 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202106_x09_y10.geojson | [18 / 77] (23.38%)
+2026-06-19 16:10:49,137 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202107_x09_y10.geojson [19/77]
+2026-06-19 16:24:55,274 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202107_x09_y10.geojson | [19 / 77] (24.68%)
+2026-06-19 16:24:55,274 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202108_x09_y10.geojson [20/77]
+2026-06-19 16:39:21,393 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202108_x09_y10.geojson | [20 / 77] (25.97%)
+2026-06-19 16:39:21,394 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202109_x09_y10.geojson [21/77]
+2026-06-19 16:53:14,673 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202109_x09_y10.geojson | [21 / 77] (27.27%)
+2026-06-19 16:53:14,673 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202110_x09_y10.geojson [22/77]
+2026-06-19 17:04:51,210 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202110_x09_y10.geojson | [22 / 77] (28.57%)
+2026-06-19 17:04:51,210 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202111_x09_y10.geojson [23/77]
+2026-06-19 17:15:41,989 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202111_x09_y10.geojson | [23 / 77] (29.87%)
+2026-06-19 17:15:41,989 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202112_x09_y10.geojson [24/77]
+2026-06-19 17:30:56,183 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202112_x09_y10.geojson | [24 / 77] (31.17%)
+2026-06-19 17:30:56,183 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202201_x09_y10.geojson [25/77]
+2026-06-19 17:44:40,071 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202201_x09_y10.geojson | [25 / 77] (32.47%)
+2026-06-19 17:44:40,071 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202202_x09_y10.geojson [26/77]
+2026-06-19 17:54:53,637 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202202_x09_y10.geojson | [26 / 77] (33.77%)
+2026-06-19 17:54:53,637 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202203_x09_y10.geojson [27/77]
+2026-06-19 18:09:25,157 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202203_x09_y10.geojson | [27 / 77] (35.06%)
+2026-06-19 18:09:25,157 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202204_x09_y10.geojson [28/77]
+2026-06-19 18:25:21,573 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202204_x09_y10.geojson | [28 / 77] (36.36%)
+2026-06-19 18:25:21,573 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202205_x09_y10.geojson [29/77]
+2026-06-19 18:39:45,182 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202205_x09_y10.geojson | [29 / 77] (37.66%)
+2026-06-19 18:39:45,182 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202206_x09_y10.geojson [30/77]
+2026-06-19 18:57:27,151 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202206_x09_y10.geojson | [30 / 77] (38.96%)
+2026-06-19 18:57:27,151 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202207_x09_y10.geojson [31/77]
+2026-06-19 19:14:09,182 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202207_x09_y10.geojson | [31 / 77] (40.26%)
+2026-06-19 19:14:09,182 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202208_x09_y10.geojson [32/77]
+2026-06-19 19:33:00,842 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202208_x09_y10.geojson | [32 / 77] (41.56%)
+2026-06-19 19:33:00,842 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202209_x09_y10.geojson [33/77]
+2026-06-19 19:48:28,302 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202209_x09_y10.geojson | [33 / 77] (42.86%)
+2026-06-19 19:48:28,302 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202210_x09_y10.geojson [34/77]
+2026-06-19 20:04:33,753 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202210_x09_y10.geojson | [34 / 77] (44.16%)
+2026-06-19 20:04:33,753 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202211_x09_y10.geojson [35/77]
+2026-06-19 20:18:44,579 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202211_x09_y10.geojson | [35 / 77] (45.45%)
+2026-06-19 20:18:44,580 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202212_x09_y10.geojson [36/77]
+2026-06-19 20:30:59,816 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202212_x09_y10.geojson | [36 / 77] (46.75%)
+2026-06-19 20:30:59,816 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202301_x09_y10.geojson [37/77]
+2026-06-19 20:45:14,268 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202301_x09_y10.geojson | [37 / 77] (48.05%)
+2026-06-19 20:45:14,270 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202302_x09_y10.geojson [38/77]
+2026-06-19 20:59:46,241 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202302_x09_y10.geojson | [38 / 77] (49.35%)
+2026-06-19 20:59:46,241 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202303_x09_y10.geojson [39/77]
+2026-06-19 21:15:15,940 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202303_x09_y10.geojson | [39 / 77] (50.65%)
+2026-06-19 21:15:15,940 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202304_x09_y10.geojson [40/77]
+2026-06-19 21:29:49,652 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202304_x09_y10.geojson | [40 / 77] (51.95%)
+2026-06-19 21:29:49,653 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202305_x09_y10.geojson [41/77]
+2026-06-19 21:41:51,093 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202305_x09_y10.geojson | [41 / 77] (53.25%)
+2026-06-19 21:41:51,093 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202306_x09_y10.geojson [42/77]
+2026-06-19 21:56:25,127 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202306_x09_y10.geojson | [42 / 77] (54.55%)
+2026-06-19 21:56:25,127 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202307_x09_y10.geojson [43/77]
+2026-06-19 22:13:08,094 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202307_x09_y10.geojson | [43 / 77] (55.84%)
+2026-06-19 22:13:08,094 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202308_x09_y10.geojson [44/77]
+2026-06-19 22:28:13,913 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202308_x09_y10.geojson | [44 / 77] (57.14%)
+2026-06-19 22:28:13,913 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202309_x09_y10.geojson [45/77]
+2026-06-19 22:43:32,647 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202309_x09_y10.geojson | [45 / 77] (58.44%)
+2026-06-19 22:43:32,647 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202310_x09_y10.geojson [46/77]
+2026-06-19 22:58:28,483 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202310_x09_y10.geojson | [46 / 77] (59.74%)
+2026-06-19 22:58:28,483 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202311_x09_y10.geojson [47/77]
+2026-06-19 23:12:22,086 - INFO - run_composites.py:76 - ✔ Processed ../geojsons/compgen\compgen_202311_x09_y10.geojson | [47 / 77] (61.04%)
+2026-06-19 23:12:22,086 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202312_x09_y10.geojson [48/77]
+2026-06-19 23:28:32,681 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202312_x09_y10.geojson with exit code 1 | [48 / 77] (62.34%)
+2026-06-19 23:28:34,683 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202401_x09_y10.geojson [49/77]
+2026-06-19 23:29:16,937 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202401_x09_y10.geojson with exit code 1 | [49 / 77] (63.64%)
+2026-06-19 23:29:18,938 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202402_x09_y10.geojson [50/77]
+2026-06-19 23:30:01,685 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202402_x09_y10.geojson with exit code 1 | [50 / 77] (64.94%)
+2026-06-19 23:30:03,686 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202403_x09_y10.geojson [51/77]
+2026-06-19 23:30:45,954 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202403_x09_y10.geojson with exit code 1 | [51 / 77] (66.23%)
+2026-06-19 23:30:47,954 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202404_x09_y10.geojson [52/77]
+2026-06-19 23:31:30,730 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202404_x09_y10.geojson with exit code 1 | [52 / 77] (67.53%)
+2026-06-19 23:31:32,730 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202405_x09_y10.geojson [53/77]
+2026-06-19 23:32:14,166 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202405_x09_y10.geojson with exit code 1 | [53 / 77] (68.83%)
+2026-06-19 23:32:16,166 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202406_x09_y10.geojson [54/77]
+2026-06-19 23:32:58,452 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202406_x09_y10.geojson with exit code 1 | [54 / 77] (70.13%)
+2026-06-19 23:33:00,454 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202407_x09_y10.geojson [55/77]
+2026-06-19 23:33:42,024 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202407_x09_y10.geojson with exit code 1 | [55 / 77] (71.43%)
+2026-06-19 23:33:44,025 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202408_x09_y10.geojson [56/77]
+2026-06-19 23:34:26,214 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202408_x09_y10.geojson with exit code 1 | [56 / 77] (72.73%)
+2026-06-19 23:34:28,215 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202409_x09_y10.geojson [57/77]
+2026-06-19 23:35:10,220 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202409_x09_y10.geojson with exit code 1 | [57 / 77] (74.03%)
+2026-06-19 23:35:12,221 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202410_x09_y10.geojson [58/77]
+2026-06-19 23:35:54,588 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202410_x09_y10.geojson with exit code 1 | [58 / 77] (75.32%)
+2026-06-19 23:35:56,589 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202411_x09_y10.geojson [59/77]
+2026-06-19 23:36:38,346 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202411_x09_y10.geojson with exit code 1 | [59 / 77] (76.62%)
+2026-06-19 23:36:40,347 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202412_x09_y10.geojson [60/77]
+2026-06-19 23:37:21,965 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202412_x09_y10.geojson with exit code 1 | [60 / 77] (77.92%)
+2026-06-19 23:37:23,966 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202501_x09_y10.geojson [61/77]
+2026-06-19 23:38:06,701 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202501_x09_y10.geojson with exit code 1 | [61 / 77] (79.22%)
+2026-06-19 23:38:08,702 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202502_x09_y10.geojson [62/77]
+2026-06-19 23:38:50,899 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202502_x09_y10.geojson with exit code 1 | [62 / 77] (80.52%)
+2026-06-19 23:38:52,900 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202503_x09_y10.geojson [63/77]
+2026-06-19 23:39:34,944 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202503_x09_y10.geojson with exit code 1 | [63 / 77] (81.82%)
+2026-06-19 23:39:36,945 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202504_x09_y10.geojson [64/77]
+2026-06-19 23:40:18,512 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202504_x09_y10.geojson with exit code 1 | [64 / 77] (83.12%)
+2026-06-19 23:40:20,513 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202505_x09_y10.geojson [65/77]
+2026-06-19 23:41:03,128 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202505_x09_y10.geojson with exit code 1 | [65 / 77] (84.42%)
+2026-06-19 23:41:05,128 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202506_x09_y10.geojson [66/77]
+2026-06-19 23:41:46,298 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202506_x09_y10.geojson with exit code 1 | [66 / 77] (85.71%)
+2026-06-19 23:41:48,299 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202507_x09_y10.geojson [67/77]
+2026-06-19 23:42:30,252 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202507_x09_y10.geojson with exit code 1 | [67 / 77] (87.01%)
+2026-06-19 23:42:32,254 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202508_x09_y10.geojson [68/77]
+2026-06-19 23:43:14,539 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202508_x09_y10.geojson with exit code 1 | [68 / 77] (88.31%)
+2026-06-19 23:43:16,540 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202509_x09_y10.geojson [69/77]
+2026-06-19 23:43:58,606 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202509_x09_y10.geojson with exit code 1 | [69 / 77] (89.61%)
+2026-06-19 23:44:00,606 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202510_x09_y10.geojson [70/77]
+2026-06-19 23:44:42,405 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202510_x09_y10.geojson with exit code 1 | [70 / 77] (90.91%)
+2026-06-19 23:44:44,405 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202511_x09_y10.geojson [71/77]
+2026-06-19 23:45:25,963 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202511_x09_y10.geojson with exit code 1 | [71 / 77] (92.21%)
+2026-06-19 23:45:27,964 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202512_x09_y10.geojson [72/77]
+2026-06-19 23:46:09,546 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202512_x09_y10.geojson with exit code 1 | [72 / 77] (93.51%)
+2026-06-19 23:46:11,547 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202601_x09_y10.geojson [73/77]
+2026-06-19 23:46:52,439 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202601_x09_y10.geojson with exit code 1 | [73 / 77] (94.81%)
+2026-06-19 23:46:54,440 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202602_x09_y10.geojson [74/77]
+2026-06-19 23:47:35,362 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202602_x09_y10.geojson with exit code 1 | [74 / 77] (96.1%)
+2026-06-19 23:47:37,364 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202603_x09_y10.geojson [75/77]
+2026-06-19 23:48:18,486 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202603_x09_y10.geojson with exit code 1 | [75 / 77] (97.4%)
+2026-06-19 23:48:20,487 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202604_x09_y10.geojson [76/77]
+2026-06-19 23:49:01,801 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202604_x09_y10.geojson with exit code 1 | [76 / 77] (98.7%)
+2026-06-19 23:49:03,802 - INFO - run_composites.py:66 - [>] Launching single-shot: ../geojsons/compgen\compgen_202605_x09_y10.geojson [77/77]
+2026-06-19 23:49:45,745 - ERROR - run_composites.py:78 - ✖ Failed ../geojsons/compgen\compgen_202605_x09_y10.geojson with exit code 1 | [77 / 77] (100.0%)
+2026-06-19 23:49:47,748 - INFO - run_composites.py:84 - Triggering OWS update
+2026-06-19 23:49:56,375 - ERROR - run_composites.py:108 - datacube-ows-update failed (rc=1)
