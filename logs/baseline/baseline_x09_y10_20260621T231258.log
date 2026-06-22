@@ -1,0 +1,57 @@
+2026-06-21 23:12:58,155 - INFO - baseline.py:44 - #######################################################################
+2026-06-21 23:13:03,209 - INFO - baseline.py:59 - Dask dashboard is available at: http://127.0.0.1:8787/status
+2026-06-21 23:13:03,784 - INFO - baseline.py:65 - Create directories and naming conversions
+2026-06-21 23:13:03,808 - INFO - baseline.py:76 - Dataset location: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331
+2026-06-21 23:13:03,808 - INFO - baseline.py:80 - Computing baseline M and SD for NDVI
+2026-06-21 23:13:03,811 - INFO - baseline.py:82 - Lazy loading time series
+2026-06-21 23:14:37,284 - INFO - baseline.py:92 - Lazy applying nodata mask
+2026-06-21 23:14:41,835 - INFO - baseline.py:99 - Computing Mean (M)
+2026-06-21 23:14:50,713 - INFO - baseline.py:101 - Computing Standard Deviation (SD)
+2026-06-21 23:14:53,832 - INFO - baseline.py:104 - Assigning names to xr.DataArrays
+2026-06-21 23:14:53,832 - INFO - baseline.py:108 - Merge into xr.Dataset
+2026-06-21 23:14:53,833 - INFO - baseline.py:111 - Scale and nodata -32768
+2026-06-21 23:14:53,833 - INFO - baseline.py:112 - Configure metadata of baseline dataset
+2026-06-21 23:14:54,637 - INFO - baseline.py:122 - Append baseline dataset of NDVI in list
+2026-06-21 23:14:54,638 - INFO - baseline.py:80 - Computing baseline M and SD for EVI
+2026-06-21 23:14:54,638 - INFO - baseline.py:82 - Lazy loading time series
+2026-06-21 23:15:52,249 - INFO - baseline.py:92 - Lazy applying nodata mask
+2026-06-21 23:15:56,818 - INFO - baseline.py:99 - Computing Mean (M)
+2026-06-21 23:16:05,782 - INFO - baseline.py:101 - Computing Standard Deviation (SD)
+2026-06-21 23:16:08,322 - INFO - baseline.py:104 - Assigning names to xr.DataArrays
+2026-06-21 23:16:08,322 - INFO - baseline.py:108 - Merge into xr.Dataset
+2026-06-21 23:16:08,323 - INFO - baseline.py:111 - Scale and nodata -32768
+2026-06-21 23:16:08,323 - INFO - baseline.py:112 - Configure metadata of baseline dataset
+2026-06-21 23:16:09,068 - INFO - baseline.py:122 - Append baseline dataset of EVI in list
+2026-06-21 23:16:09,068 - INFO - baseline.py:80 - Computing baseline M and SD for PSRI2
+2026-06-21 23:16:09,068 - INFO - baseline.py:82 - Lazy loading time series
+2026-06-21 23:17:10,631 - INFO - baseline.py:92 - Lazy applying nodata mask
+2026-06-21 23:17:15,322 - INFO - baseline.py:99 - Computing Mean (M)
+2026-06-21 23:17:24,297 - INFO - baseline.py:101 - Computing Standard Deviation (SD)
+2026-06-21 23:17:27,000 - INFO - baseline.py:104 - Assigning names to xr.DataArrays
+2026-06-21 23:17:27,002 - INFO - baseline.py:108 - Merge into xr.Dataset
+2026-06-21 23:17:27,003 - INFO - baseline.py:111 - Scale and nodata -32768
+2026-06-21 23:17:27,003 - INFO - baseline.py:112 - Configure metadata of baseline dataset
+2026-06-21 23:17:27,798 - INFO - baseline.py:122 - Append baseline dataset of PSRI2 in list
+2026-06-21 23:17:27,798 - INFO - baseline.py:126 - Done with computing baseline of all spectral indices
+2026-06-21 23:17:27,798 - INFO - baseline.py:127 - Now creating the overall baseline dataset
+2026-06-21 23:17:27,800 - INFO - baseline.py:129 - Overall baseline dataset constructed
+2026-06-21 23:17:27,800 - INFO - baseline.py:131 - Assign time range and tile ID in metadata
+2026-06-21 23:17:27,800 - INFO - baseline.py:136 - Writing GTiff (COG) to disk
+2026-06-21 23:17:36,739 - INFO - baseline.py:152 - Write NDVI_MEAN -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_NDVI_mean.tif
+2026-06-21 23:17:45,395 - INFO - baseline.py:152 - Write NDVI_STD -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_NDVI_std.tif
+2026-06-21 23:17:54,319 - INFO - baseline.py:152 - Write EVI_MEAN -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_EVI_mean.tif
+2026-06-21 23:18:03,063 - INFO - baseline.py:152 - Write EVI_STD -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_EVI_std.tif
+2026-06-21 23:18:11,849 - INFO - baseline.py:152 - Write PSRI2_MEAN -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_PSRI2_mean.tif
+2026-06-21 23:18:20,547 - INFO - baseline.py:152 - Write PSRI2_STD -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/baseline/x09/y10/20200101_20230331/S2L2A_baseline_x09y10_20200101_20230331_PSRI2_std.tif
+2026-06-21 23:18:20,554 - INFO - baseline.py:154 - Assert relative paths and product measurements are matched
+2026-06-21 23:18:20,593 - INFO - baseline.py:160 - Prepare metadata YAML document
+2026-06-21 23:18:20,677 - INFO - baseline.py:179 - Write metadata YAML document to disk
+2026-06-21 23:18:20,692 - INFO - baseline.py:184 - Create datacube.model.Dataset from eo3 metadata
+2026-06-21 23:18:20,705 - INFO - baseline.py:197 - Index to datacube
+2026-06-21 23:18:20,705 - INFO - _datasets.py:191 - Indexing b1ee0eed-951e-411e-bcee-2eb1df5fb59a
+2026-06-21 23:18:20,721 - INFO - baseline.py:200 - 
+2026-06-21 23:18:20,721 - INFO - baseline.py:201 - ✔✔✔ COMPLETED: Tile x09_y10 | In 5.28 minutes
+2026-06-21 23:18:20,721 - INFO - baseline.py:202 - 
+2026-06-21 23:18:20,721 - INFO - baseline.py:210 - Closing Dask client
+2026-06-21 23:18:20,722 - INFO - baseline.py:214 - Closing Dask cluster
+2026-06-21 23:18:20,722 - INFO - baseline.py:215 - #######################################################################

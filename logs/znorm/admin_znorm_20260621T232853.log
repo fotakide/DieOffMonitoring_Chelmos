@@ -1,0 +1,78 @@
+2026-06-21 23:28:53,957 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202304_x09_y10.geojson [1/38]
+2026-06-21 23:29:29,745 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202304_x09_y10.geojson | [1 / 38] (2.63%)
+2026-06-21 23:29:29,745 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202305_x09_y10.geojson [2/38]
+2026-06-21 23:30:04,417 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202305_x09_y10.geojson | [2 / 38] (5.26%)
+2026-06-21 23:30:04,418 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202306_x09_y10.geojson [3/38]
+2026-06-21 23:30:39,182 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202306_x09_y10.geojson | [3 / 38] (7.89%)
+2026-06-21 23:30:39,182 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202307_x09_y10.geojson [4/38]
+2026-06-21 23:31:14,507 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202307_x09_y10.geojson | [4 / 38] (10.53%)
+2026-06-21 23:31:14,507 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202308_x09_y10.geojson [5/38]
+2026-06-21 23:31:49,949 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202308_x09_y10.geojson | [5 / 38] (13.16%)
+2026-06-21 23:31:49,949 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202309_x09_y10.geojson [6/38]
+2026-06-21 23:32:25,288 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202309_x09_y10.geojson | [6 / 38] (15.79%)
+2026-06-21 23:32:25,288 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202310_x09_y10.geojson [7/38]
+2026-06-21 23:33:00,416 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202310_x09_y10.geojson | [7 / 38] (18.42%)
+2026-06-21 23:33:00,416 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202311_x09_y10.geojson [8/38]
+2026-06-21 23:33:35,559 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202311_x09_y10.geojson | [8 / 38] (21.05%)
+2026-06-21 23:33:35,559 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202312_x09_y10.geojson [9/38]
+2026-06-21 23:34:10,981 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202312_x09_y10.geojson | [9 / 38] (23.68%)
+2026-06-21 23:34:10,981 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202401_x09_y10.geojson [10/38]
+2026-06-21 23:34:46,179 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202401_x09_y10.geojson | [10 / 38] (26.32%)
+2026-06-21 23:34:46,179 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202402_x09_y10.geojson [11/38]
+2026-06-21 23:35:21,034 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202402_x09_y10.geojson | [11 / 38] (28.95%)
+2026-06-21 23:35:21,034 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202403_x09_y10.geojson [12/38]
+2026-06-21 23:35:56,554 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202403_x09_y10.geojson | [12 / 38] (31.58%)
+2026-06-21 23:35:56,554 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202404_x09_y10.geojson [13/38]
+2026-06-21 23:36:31,992 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202404_x09_y10.geojson | [13 / 38] (34.21%)
+2026-06-21 23:36:31,992 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202405_x09_y10.geojson [14/38]
+2026-06-21 23:37:07,466 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202405_x09_y10.geojson | [14 / 38] (36.84%)
+2026-06-21 23:37:07,467 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202406_x09_y10.geojson [15/38]
+2026-06-21 23:37:43,168 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202406_x09_y10.geojson | [15 / 38] (39.47%)
+2026-06-21 23:37:43,168 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202407_x09_y10.geojson [16/38]
+2026-06-21 23:38:18,269 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202407_x09_y10.geojson | [16 / 38] (42.11%)
+2026-06-21 23:38:18,269 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202408_x09_y10.geojson [17/38]
+2026-06-21 23:38:53,917 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202408_x09_y10.geojson | [17 / 38] (44.74%)
+2026-06-21 23:38:53,918 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202409_x09_y10.geojson [18/38]
+2026-06-21 23:39:29,414 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202409_x09_y10.geojson | [18 / 38] (47.37%)
+2026-06-21 23:39:29,414 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202410_x09_y10.geojson [19/38]
+2026-06-21 23:40:05,361 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202410_x09_y10.geojson | [19 / 38] (50.0%)
+2026-06-21 23:40:05,361 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202411_x09_y10.geojson [20/38]
+2026-06-21 23:40:40,993 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202411_x09_y10.geojson | [20 / 38] (52.63%)
+2026-06-21 23:40:40,993 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202412_x09_y10.geojson [21/38]
+2026-06-21 23:41:15,730 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202412_x09_y10.geojson | [21 / 38] (55.26%)
+2026-06-21 23:41:15,730 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202501_x09_y10.geojson [22/38]
+2026-06-21 23:41:49,980 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202501_x09_y10.geojson | [22 / 38] (57.89%)
+2026-06-21 23:41:49,980 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202502_x09_y10.geojson [23/38]
+2026-06-21 23:42:24,891 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202502_x09_y10.geojson | [23 / 38] (60.53%)
+2026-06-21 23:42:24,891 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202503_x09_y10.geojson [24/38]
+2026-06-21 23:43:00,978 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202503_x09_y10.geojson | [24 / 38] (63.16%)
+2026-06-21 23:43:00,978 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202504_x09_y10.geojson [25/38]
+2026-06-21 23:43:36,550 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202504_x09_y10.geojson | [25 / 38] (65.79%)
+2026-06-21 23:43:36,550 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202505_x09_y10.geojson [26/38]
+2026-06-21 23:44:12,236 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202505_x09_y10.geojson | [26 / 38] (68.42%)
+2026-06-21 23:44:12,236 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202506_x09_y10.geojson [27/38]
+2026-06-21 23:44:48,085 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202506_x09_y10.geojson | [27 / 38] (71.05%)
+2026-06-21 23:44:48,085 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202507_x09_y10.geojson [28/38]
+2026-06-21 23:45:24,175 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202507_x09_y10.geojson | [28 / 38] (73.68%)
+2026-06-21 23:45:24,176 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202508_x09_y10.geojson [29/38]
+2026-06-21 23:45:59,717 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202508_x09_y10.geojson | [29 / 38] (76.32%)
+2026-06-21 23:45:59,717 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202509_x09_y10.geojson [30/38]
+2026-06-21 23:46:35,347 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202509_x09_y10.geojson | [30 / 38] (78.95%)
+2026-06-21 23:46:35,347 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202510_x09_y10.geojson [31/38]
+2026-06-21 23:47:11,347 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202510_x09_y10.geojson | [31 / 38] (81.58%)
+2026-06-21 23:47:11,347 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202511_x09_y10.geojson [32/38]
+2026-06-21 23:47:47,061 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202511_x09_y10.geojson | [32 / 38] (84.21%)
+2026-06-21 23:47:47,062 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202512_x09_y10.geojson [33/38]
+2026-06-21 23:48:23,193 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202512_x09_y10.geojson | [33 / 38] (86.84%)
+2026-06-21 23:48:23,193 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202601_x09_y10.geojson [34/38]
+2026-06-21 23:48:58,469 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202601_x09_y10.geojson | [34 / 38] (89.47%)
+2026-06-21 23:48:58,469 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202602_x09_y10.geojson [35/38]
+2026-06-21 23:49:33,366 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202602_x09_y10.geojson | [35 / 38] (92.11%)
+2026-06-21 23:49:33,366 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202603_x09_y10.geojson [36/38]
+2026-06-21 23:50:09,061 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202603_x09_y10.geojson | [36 / 38] (94.74%)
+2026-06-21 23:50:09,061 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202604_x09_y10.geojson [37/38]
+2026-06-21 23:50:45,210 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202604_x09_y10.geojson | [37 / 38] (97.37%)
+2026-06-21 23:50:45,210 - INFO - run_z_normalization.py:70 - [>] Launching single-shot: ../geojsons/znorm\znorm_202605_x09_y10.geojson [38/38]
+2026-06-21 23:51:21,280 - INFO - run_z_normalization.py:80 - ✔ Processed ../geojsons/znorm\znorm_202605_x09_y10.geojson | [38 / 38] (100.0%)
+2026-06-21 23:51:21,280 - INFO - run_z_normalization.py:88 - Triggering OWS update
+2026-06-21 23:51:27,978 - INFO - run_z_normalization.py:114 - OWS update completed successfully.

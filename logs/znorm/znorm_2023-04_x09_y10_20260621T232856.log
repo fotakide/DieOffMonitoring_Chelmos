@@ -1,0 +1,51 @@
+2026-06-21 23:28:56,705 - INFO - z_normalization.py:42 - #######################################################################
+2026-06-21 23:28:57,220 - INFO - z_normalization.py:56 - Starting Z-Normalization for x09_y10 | 2023-04
+2026-06-21 23:28:57,220 - INFO - z_normalization.py:58 - Create directories and naming conversions
+2026-06-21 23:28:57,240 - INFO - z_normalization.py:69 - Dataset location: //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/z_normalized/x09/y10/2023/4/01
+2026-06-21 23:28:57,241 - INFO - z_normalization.py:74 - Z-Normalization | NDVI
+2026-06-21 23:28:58,020 - INFO - z_normalization.py:83 - Loaded baseline
+2026-06-21 23:28:58,020 - INFO - z_normalization.py:86 - Set up values | NDVI_mean
+2026-06-21 23:28:58,132 - INFO - z_normalization.py:86 - Set up values | NDVI_std
+2026-06-21 23:28:58,695 - INFO - z_normalization.py:101 - Loaded composite
+2026-06-21 23:28:58,695 - INFO - z_normalization.py:103 - Set up values | NDVI
+2026-06-21 23:28:58,799 - INFO - z_normalization.py:110 - Setting up normalization ... 
+2026-06-21 23:28:58,800 - INFO - z_normalization.py:114 - Setting up normalization ... done
+2026-06-21 23:28:58,800 - INFO - z_normalization.py:116 - Normalizing ... 
+2026-06-21 23:28:59,126 - INFO - z_normalization.py:121 - Normalizing ... done
+2026-06-21 23:28:59,178 - INFO - z_normalization.py:74 - Z-Normalization | EVI
+2026-06-21 23:28:59,935 - INFO - z_normalization.py:83 - Loaded baseline
+2026-06-21 23:28:59,935 - INFO - z_normalization.py:86 - Set up values | EVI_mean
+2026-06-21 23:29:00,048 - INFO - z_normalization.py:86 - Set up values | EVI_std
+2026-06-21 23:29:00,618 - INFO - z_normalization.py:101 - Loaded composite
+2026-06-21 23:29:00,618 - INFO - z_normalization.py:103 - Set up values | EVI
+2026-06-21 23:29:00,721 - INFO - z_normalization.py:110 - Setting up normalization ... 
+2026-06-21 23:29:00,721 - INFO - z_normalization.py:114 - Setting up normalization ... done
+2026-06-21 23:29:00,721 - INFO - z_normalization.py:116 - Normalizing ... 
+2026-06-21 23:29:01,038 - INFO - z_normalization.py:121 - Normalizing ... done
+2026-06-21 23:29:01,089 - INFO - z_normalization.py:74 - Z-Normalization | PSRI2
+2026-06-21 23:29:01,791 - INFO - z_normalization.py:83 - Loaded baseline
+2026-06-21 23:29:01,791 - INFO - z_normalization.py:86 - Set up values | PSRI2_mean
+2026-06-21 23:29:01,903 - INFO - z_normalization.py:86 - Set up values | PSRI2_std
+2026-06-21 23:29:02,431 - INFO - z_normalization.py:101 - Loaded composite
+2026-06-21 23:29:02,431 - INFO - z_normalization.py:103 - Set up values | PSRI2
+2026-06-21 23:29:02,545 - INFO - z_normalization.py:110 - Setting up normalization ... 
+2026-06-21 23:29:02,545 - INFO - z_normalization.py:114 - Setting up normalization ... done
+2026-06-21 23:29:02,545 - INFO - z_normalization.py:116 - Normalizing ... 
+2026-06-21 23:29:02,849 - INFO - z_normalization.py:121 - Normalizing ... done
+2026-06-21 23:29:02,902 - INFO - z_normalization.py:127 - Merging into one dataset
+2026-06-21 23:29:02,904 - INFO - z_normalization.py:133 - Scale and Define data types & nodata per band
+2026-06-21 23:29:02,905 - INFO - z_normalization.py:145 - Assign time range and tile ID in metadata
+2026-06-21 23:29:02,905 - INFO - z_normalization.py:151 - Write bands to raster COG files
+2026-06-21 23:29:11,618 - INFO - z_normalization.py:164 - Write NDVI_Z -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/z_normalized/x09/y10/2023/4/01/S2L2A_znorm_x09y10_20234_NDVI_z.tif
+2026-06-21 23:29:20,437 - INFO - z_normalization.py:164 - Write EVI_Z -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/z_normalized/x09/y10/2023/4/01/S2L2A_znorm_x09y10_20234_EVI_z.tif
+2026-06-21 23:29:29,227 - INFO - z_normalization.py:164 - Write PSRI2_Z -> //nas-rs.topo.auth.gr/Latomeia/DROUGHT_CHELMOS/z_normalized/x09/y10/2023/4/01/S2L2A_znorm_x09y10_20234_PSRI2_z.tif
+2026-06-21 23:29:29,227 - INFO - z_normalization.py:166 - Assert relative paths and product measurements are matched
+2026-06-21 23:29:29,272 - INFO - z_normalization.py:172 - Prepare metadata YAML document
+2026-06-21 23:29:29,366 - INFO - z_normalization.py:192 - Write metadata YAML document to disk
+2026-06-21 23:29:29,382 - INFO - z_normalization.py:197 - Create datacube.model.Dataset from eo3 metadata
+2026-06-21 23:29:29,386 - INFO - z_normalization.py:210 - Index to datacube
+2026-06-21 23:29:29,386 - INFO - _datasets.py:191 - Indexing 317e9829-7057-4cc4-9003-38fc0f3ade6d
+2026-06-21 23:29:29,399 - INFO - z_normalization.py:213 - 
+2026-06-21 23:29:29,399 - INFO - z_normalization.py:214 -              ✔✔✔ COMPLETED: Tile x09_y10 | Time: 2023-04 | In 0.54 minutes
+2026-06-21 23:29:29,399 - INFO - z_normalization.py:215 - 
+2026-06-21 23:29:29,399 - INFO - z_normalization.py:230 - #######################################################################
