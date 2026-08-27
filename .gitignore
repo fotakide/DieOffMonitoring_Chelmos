@@ -1,5 +1,7 @@
 *.docx
 
+drought_2025_merged_v3*
+
 /anciliary/Habitats2018*
 /anciliary/*.qgz
 /anciliary/*.lock

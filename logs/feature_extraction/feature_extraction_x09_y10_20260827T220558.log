@@ -1,0 +1,34 @@
+2026-08-27 22:05:58,465 - INFO - run_feature_values_extraction.py:74 - [>] Feature value extraction | tile: x09_y10 | layer: ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3.shp
+2026-08-27 22:05:58,465 - INFO - feature_values_extraction.py:99 - #######################################################################
+2026-08-27 22:05:58,465 - INFO - feature_values_extraction.py:102 - Starting feature value extraction | 2023-04-01 -> 2026-05-31
+2026-08-27 22:05:58,959 - INFO - feature_values_extraction.py:106 - Read vector layer and reproject to EPSG:3035
+2026-08-27 22:05:59,120 - INFO - feature_values_extraction.py:56 - Read 14986 features from ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3.shp | native CRS: EPSG:2100
+2026-08-27 22:05:59,250 - INFO - feature_values_extraction.py:64 - Reprojected vectors to EPSG:3035
+2026-08-27 22:05:59,251 - INFO - feature_values_extraction.py:109 - Vector bounds (EPSG:3035) | x: 5386396.67 - 5395298.48 | y: 1736051.57 - 1749475.45
+2026-08-27 22:05:59,251 - INFO - feature_values_extraction.py:111 - Load z_normalized over the vector extent
+2026-08-27 22:06:11,849 - INFO - feature_values_extraction.py:77 - Loaded grid | shape: Shape2d(x=891, y=1343) | crs: PROJCRS["ETRS89-extended / LAEA Europe",BASEGEOGCRS["ETRS89",ENSEMBLE["European Terrestrial Reference System 1989 ensemble",MEMBER["European Terrestrial Reference Frame 1989"],MEMBER["European Terrestrial Reference Frame 1990"],MEMBER["European Terrestrial Reference Frame 1991"],MEMBER["European Terrestrial Reference Frame 1992"],MEMBER["European Terrestrial Reference Frame 1993"],MEMBER["European Terrestrial Reference Frame 1994"],MEMBER["European Terrestrial Reference Frame 1996"],MEMBER["European Terrestrial Reference Frame 1997"],MEMBER["European Terrestrial Reference Frame 2000"],MEMBER["European Terrestrial Reference Frame 2005"],MEMBER["European Terrestrial Reference Frame 2014"],MEMBER["European Terrestrial Reference Frame 2020"],ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[0.1]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4258]],CONVERSION["Europe Equal Area 2001",METHOD["Lambert Azimuthal Equal Area",ID["EPSG",9820]],PARAMETER["Latitude of natural origin",52,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",10,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",4321000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",3210000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (Y)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (X)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Statistical analysis."],AREA["Europe - European Union (EU) countries and candidates. Europe - onshore and offshore: Albania; Andorra; Austria; Belgium; Bosnia and Herzegovina; Bulgaria; Croatia; Cyprus; Czechia; Denmark; Estonia; Faroe Islands; Finland; France; Germany; Gibraltar; Greece; Hungary; Iceland; Ireland; Italy; Kosovo; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Monaco; Montenegro; Netherlands; North Macedonia; Norway including Svalbard and Jan Mayen; Poland; Portugal including Madeira and Azores; Romania; San Marino; Serbia; Slovakia; Slovenia; Spain including Canary Islands; Sweden; Switzerland; Türkiye (Turkey); United Kingdom (UK) including Channel Islands and Isle of Man; Vatican City State."],BBOX[24.6,-35.58,84.73,44.83]],ID["EPSG",3035]] | resolution: Resolution(x=10, y=-10)
+2026-08-27 22:06:11,849 - INFO - feature_values_extraction.py:78 - Loaded grid | transform: (10.0, 0.0, 5386390.0, 0.0, -10.0, 1749480.0)
+2026-08-27 22:06:11,849 - INFO - feature_values_extraction.py:134 - Loaded z_normalized | 38 time steps | ['NDVI_z', 'EVI_z', 'PSRI2_z']
+2026-08-27 22:06:11,850 - INFO - feature_values_extraction.py:139 - Load tcd2023 on the z_normalized grid
+2026-08-27 22:06:12,002 - INFO - feature_values_extraction.py:148 - Loaded tcd2023 | valid pixels: 1196613
+2026-08-27 22:06:12,002 - INFO - feature_values_extraction.py:150 - Load copdem on the z_normalized grid
+2026-08-27 22:06:12,341 - INFO - feature_values_extraction.py:159 - Loaded copdem | elevation & aspect on Shape2d(x=891, y=1343)
+2026-08-27 22:06:12,341 - INFO - feature_values_extraction.py:161 - Rasterize vectors onto the z_normalized grid | all_touched=True
+2026-08-27 22:06:16,165 - INFO - feature_values_extraction.py:186 - Rasterized | 35530 pixels | 13771 of 14986 features carry a pixel
+2026-08-27 22:06:16,165 - INFO - feature_values_extraction.py:188 - 1215 sub-pixel features share a pixel with a neighbour and were overwritten by the burn; the n_polys column preserves how many polygons hit each pixel
+2026-08-27 22:06:16,166 - INFO - feature_values_extraction.py:192 - Pixels whose centre also falls inside a polygon: 7101
+2026-08-27 22:06:16,166 - INFO - feature_values_extraction.py:199 - Build the per-pixel dataframe
+2026-08-27 22:06:16,247 - INFO - feature_values_extraction.py:229 - Extracted 38 monthly columns | ndvi_z_*
+2026-08-27 22:06:16,316 - INFO - feature_values_extraction.py:229 - Extracted 38 monthly columns | evi_z_*
+2026-08-27 22:06:16,384 - INFO - feature_values_extraction.py:229 - Extracted 38 monthly columns | psri2_z_*
+2026-08-27 22:06:16,503 - INFO - feature_values_extraction.py:237 - Dataframe built | 35530 rows x 123 columns
+2026-08-27 22:06:16,504 - INFO - feature_values_extraction.py:239 - Non-null values | tcd: 35530 / 35530
+2026-08-27 22:06:16,504 - INFO - feature_values_extraction.py:239 - Non-null values | elevation: 35530 / 35530
+2026-08-27 22:06:16,504 - INFO - feature_values_extraction.py:239 - Non-null values | aspect: 35530 / 35530
+2026-08-27 22:06:16,504 - INFO - feature_values_extraction.py:241 - Write CSV -> ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3_odc_extracted.csv
+2026-08-27 22:06:18,694 - INFO - feature_values_extraction.py:251 - Write XLSX -> ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3_odc_extracted.xlsx
+2026-08-27 22:07:01,334 - INFO - feature_values_extraction.py:255 - 
+2026-08-27 22:07:01,334 - INFO - feature_values_extraction.py:256 -              ✔✔✔ COMPLETED: 35530 pixels x 123 columns | In 1.05 minutes
+2026-08-27 22:07:01,334 - INFO - feature_values_extraction.py:257 - 
+2026-08-27 22:07:01,334 - INFO - feature_values_extraction.py:258 - #######################################################################
+2026-08-27 22:07:01,341 - INFO - run_feature_values_extraction.py:85 - ✔ Processed ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3.shp -> ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3_odc_extracted.csv | ../anciliary/drought_2025_merged_v3/drought_2025_merged_v3_odc_extracted.xlsx
